@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+.env
+out/
+
+# Чертежи, каталоги и результаты по ним
+data/drawings/*
+!data/drawings/README.md
+data/catalogs/*
+!data/catalogs/README.md
+evals/*
+!evals/README.md
+
+# Результаты живых агентов на учебной детали
+examples/demo_plate/demo_plate_*
+
+# Свой станок и свой постпроцессор
+postprocessors/
+config/machines/local.toml
+*haas*

@@ -1,0 +1,9 @@
+# Условный станок для демо. Свой опишите в local.toml рядом: он важнее и в git не попадает.
+name = "Demo 3-axis mill"
+travel_x_mm = 760.0
+travel_y_mm = 400.0
+travel_z_mm = 500.0
+max_rpm = 12000
+max_feed_mm_min = 10000.0
+fixture_plate_mm = 50.0  # плита-приспособление закреплена на столе всегда
+post = "generic"

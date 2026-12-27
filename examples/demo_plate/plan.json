@@ -1,0 +1,531 @@
+{
+  "stock": {
+    "material_group": "P1",
+    "material": "Сталь 20, лист 16 мм",
+    "side_mm": 5.0,
+    "top_mm": 1.0,
+    "bottom_mm": 1.0,
+    "sheet_thickness_mm": 16.0,
+    "basis": {
+      "kind": "shop_rule",
+      "text": "Припуск 1 мм на плоскость и 5 мм на сторону."
+    }
+  },
+  "setups": [
+    {
+      "number": 1,
+      "title": "Верхняя плоскость и все отверстия",
+      "holding": "vise",
+      "up_side": "Верхняя плоскость сверху",
+      "locating": "Нижняя черновая плоскость на параллельных подкладках, длинная сторона по неподвижной губке",
+      "clamping": "Тиски, зажим по размеру 130. Верх заготовки выступает над губками не меньше чем на 3 мм",
+      "zero": "X0 Y0 - центр заготовки. Z0 - готовая верхняя плоскость, 1 мм ниже верха заготовки",
+      "basis": {
+        "kind": "shop_rule",
+        "text": "Все отверстия за одно закрепление: их взаимное положение не зависит от переустановки."
+      },
+      "preparation": null,
+      "bolts": [],
+      "operations": [
+        {
+          "name": "ROUGH FACE TOP",
+          "kind": "face_milling",
+          "stage": "rough",
+          "features": [
+            "Верхняя плоскость"
+          ],
+          "description": "Снять припуск, оставить на чистовой проход",
+          "tool": {
+            "kind": "face_mill",
+            "diameter_mm": 63.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 1.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Снять припуск, оставить на чистовой проход"
+          }
+        },
+        {
+          "name": "FINISH FACE TOP",
+          "kind": "face_milling",
+          "stage": "finish",
+          "features": [
+            "Верхняя плоскость"
+          ],
+          "description": "Чистовой проход, Ra 3,2",
+          "tool": {
+            "kind": "face_mill",
+            "diameter_mm": 63.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 1.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Чистовой проход, Ra 3,2"
+          }
+        },
+        {
+          "name": "SPOT 10 HOLES",
+          "kind": "spot_drilling",
+          "stage": "single",
+          "features": [
+            "Отверстия Ø10",
+            "Отверстия Ø11",
+            "Резьба M6"
+          ],
+          "description": "Центровка всех отверстий",
+          "tool": {
+            "kind": "spot_drill",
+            "diameter_mm": 10.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 2.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Центровка всех отверстий"
+          }
+        },
+        {
+          "name": "DRILL 2X D9.8",
+          "kind": "drilling",
+          "stage": "rough",
+          "features": [
+            "Отверстия Ø10"
+          ],
+          "description": "Под развёртку Ø10H7",
+          "tool": {
+            "kind": "drill",
+            "diameter_mm": 9.8,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Под развёртку Ø10H7"
+          }
+        },
+        {
+          "name": "DRILL 4X D11",
+          "kind": "drilling",
+          "stage": "single",
+          "features": [
+            "Отверстия Ø11"
+          ],
+          "description": "Сквозные отверстия",
+          "tool": {
+            "kind": "drill",
+            "diameter_mm": 11.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Сквозные отверстия"
+          }
+        },
+        {
+          "name": "DRILL 4X D5",
+          "kind": "drilling",
+          "stage": "rough",
+          "features": [
+            "Резьба M6"
+          ],
+          "description": "Под резьбу M6",
+          "tool": {
+            "kind": "drill",
+            "diameter_mm": 5.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Под резьбу M6"
+          }
+        },
+        {
+          "name": "ROUGH D60",
+          "kind": "pocket_milling",
+          "stage": "rough",
+          "features": [
+            "Отверстие Ø60"
+          ],
+          "description": "Выбрать отверстие спиралью, припуск 0,25 на сторону",
+          "tool": {
+            "kind": "end_mill",
+            "diameter_mm": 16.0,
+            "diameter_is": "maximum",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Выбрать отверстие спиралью, припуск 0,25 на сторону"
+          }
+        },
+        {
+          "name": "FINISH D60",
+          "kind": "pocket_milling",
+          "stage": "finish",
+          "features": [
+            "Отверстие Ø60"
+          ],
+          "description": "Чистовой круг по стенке с коррекцией G41",
+          "tool": {
+            "kind": "end_mill",
+            "diameter_mm": 16.0,
+            "diameter_is": "maximum",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Чистовой круг по стенке с коррекцией G41"
+          }
+        },
+        {
+          "name": "REAM 2X D10 H7",
+          "kind": "reaming",
+          "stage": "finish",
+          "features": [
+            "Отверстия Ø10"
+          ],
+          "description": "Развернуть в размер Ø10H7",
+          "tool": {
+            "kind": "reamer",
+            "diameter_mm": 10.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": "H7, сквозное"
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Развернуть в размер Ø10H7"
+          }
+        },
+        {
+          "name": "CHAMFER 4X M6",
+          "kind": "chamfering",
+          "stage": "single",
+          "features": [
+            "Резьба M6",
+            "Фаска в резьбе M6"
+          ],
+          "description": "Фаска 0,5×45°",
+          "tool": {
+            "kind": "chamfer_mill",
+            "diameter_mm": 10.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 1.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Фаска 0,5×45°"
+          }
+        },
+        {
+          "name": "TAP 4X M6",
+          "kind": "tapping",
+          "stage": "finish",
+          "features": [
+            "Резьба M6"
+          ],
+          "description": "Нарезать M6-7H насквозь",
+          "tool": {
+            "kind": "tap",
+            "diameter_mm": 6.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": 1.0,
+            "requirements": "Для сквозных отверстий"
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Нарезать M6-7H насквозь"
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Нижняя плоскость",
+      "holding": "vise",
+      "up_side": "Деталь перевёрнута вокруг оси X, нижняя плоскость сверху",
+      "locating": "Готовая верхняя плоскость на параллельных подкладках",
+      "clamping": "Тиски, зажим по размеру 130. Верх заготовки выступает над губками не меньше чем на 3 мм",
+      "zero": "X0 Y0 - центр готового Ø60. Z0 - готовая нижняя плоскость, 14 мм над подкладками",
+      "basis": {
+        "kind": "shop_rule",
+        "text": "Толщина 14 от чистовой базы."
+      },
+      "preparation": null,
+      "bolts": [],
+      "operations": [
+        {
+          "name": "ROUGH FACE BOTTOM",
+          "kind": "face_milling",
+          "stage": "rough",
+          "features": [
+            "Нижняя плоскость"
+          ],
+          "description": "Снять припуск",
+          "tool": {
+            "kind": "face_mill",
+            "diameter_mm": 63.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 1.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Снять припуск"
+          }
+        },
+        {
+          "name": "FINISH FACE BOTTOM",
+          "kind": "face_milling",
+          "stage": "finish",
+          "features": [
+            "Нижняя плоскость"
+          ],
+          "description": "Чистовой проход, толщина 14",
+          "tool": {
+            "kind": "face_mill",
+            "diameter_mm": 63.0,
+            "diameter_is": "exact",
+            "min_cutting_length_mm": 1.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Чистовой проход, толщина 14"
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Наружный контур",
+      "holding": "fixture_plate",
+      "up_side": "Нижняя плоскость сверху, как в установке 2",
+      "locating": "Готовая верхняя плоскость на плите. Центр по Ø60, поворот по двум отверстиям Ø10",
+      "clamping": "Четыре болта M10 сверху через отверстия Ø11 в резьбу плиты",
+      "zero": "X0 Y0 - центр Ø60, по индикатору. Z0 - готовая нижняя плоскость, 14 мм над плитой",
+      "basis": {
+        "kind": "shop_rule",
+        "text": "Контур открыт целиком, болты стоят внутри детали."
+      },
+      "preparation": {
+        "material": "Алюминий, плита 360x260x50 мм",
+        "material_group": "N1",
+        "requirements": [
+          "Опорная плоскость обработана на этом же станке",
+          "Четыре глухие резьбы M10 под болтами",
+          "Понижение вокруг контура под выход фрезы"
+        ],
+        "holding": "Плита стоит на столе всегда. Прихватов нет, верх свободен.",
+        "operations": [
+          {
+            "name": "FACE PLATE",
+            "kind": "face_milling",
+            "stage": "single",
+            "features": [],
+            "description": "Опорная плоскость",
+            "tool": {
+              "kind": "face_mill",
+              "diameter_mm": 63.0,
+              "diameter_is": "exact",
+              "min_cutting_length_mm": 1.0,
+              "thread_pitch_mm": null,
+              "requirements": ""
+            },
+            "stop_after": null,
+            "basis": {
+              "kind": "decision",
+              "text": "Опорная плоскость"
+            }
+          },
+          {
+            "name": "RELIEF UNDER CONTOUR",
+            "kind": "pocket_milling",
+            "stage": "single",
+            "features": [],
+            "description": "Понижение под линией контура",
+            "tool": {
+              "kind": "end_mill",
+              "diameter_mm": 16.0,
+              "diameter_is": "maximum",
+              "min_cutting_length_mm": 5.0,
+              "thread_pitch_mm": null,
+              "requirements": ""
+            },
+            "stop_after": null,
+            "basis": {
+              "kind": "decision",
+              "text": "Понижение под линией контура"
+            }
+          },
+          {
+            "name": "SPOT 4 HOLES",
+            "kind": "spot_drilling",
+            "stage": "single",
+            "features": [],
+            "description": "Центровка под резьбу M10",
+            "tool": {
+              "kind": "spot_drill",
+              "diameter_mm": 10.0,
+              "diameter_is": "exact",
+              "min_cutting_length_mm": 2.0,
+              "thread_pitch_mm": null,
+              "requirements": ""
+            },
+            "stop_after": null,
+            "basis": {
+              "kind": "decision",
+              "text": "Центровка под резьбу M10"
+            }
+          },
+          {
+            "name": "DRILL 4X D8.5",
+            "kind": "drilling",
+            "stage": "rough",
+            "features": [],
+            "description": "Глухие отверстия под M10, 2 диаметра болта",
+            "tool": {
+              "kind": "drill",
+              "diameter_mm": 8.5,
+              "diameter_is": "exact",
+              "min_cutting_length_mm": 20.0,
+              "thread_pitch_mm": null,
+              "requirements": ""
+            },
+            "stop_after": null,
+            "basis": {
+              "kind": "decision",
+              "text": "Глухие отверстия под M10, 2 диаметра болта"
+            }
+          },
+          {
+            "name": "TAP 4X M10 BLIND",
+            "kind": "tapping",
+            "stage": "finish",
+            "features": [],
+            "description": "Резьба M10 на 1,5 диаметра болта",
+            "tool": {
+              "kind": "tap",
+              "diameter_mm": 10.0,
+              "diameter_is": "exact",
+              "min_cutting_length_mm": 15.0,
+              "thread_pitch_mm": 1.5,
+              "requirements": "Для глухих отверстий"
+            },
+            "stop_after": null,
+            "basis": {
+              "kind": "decision",
+              "text": "Резьба M10 на 1,5 диаметра болта"
+            }
+          }
+        ]
+      },
+      "bolts": [
+        {
+          "name": "Болты через Ø11",
+          "place": "part_holes",
+          "feature": "Отверстия Ø11",
+          "thread_mm": 10.0,
+          "count": 4,
+          "first_operation": 1,
+          "last_operation": 2,
+          "reason": "Стоят по квадрату вокруг центра и не мешают контуру."
+        }
+      ],
+      "operations": [
+        {
+          "name": "ROUGH CONTOUR",
+          "kind": "contour_milling",
+          "stage": "rough",
+          "features": [
+            "Наружный контур"
+          ],
+          "description": "Снять всё вокруг контура, припуск 0,3 на сторону",
+          "tool": {
+            "kind": "end_mill",
+            "diameter_mm": 16.0,
+            "diameter_is": "maximum",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Снять всё вокруг контура, припуск 0,3 на сторону"
+          }
+        },
+        {
+          "name": "FINISH CONTOUR",
+          "kind": "contour_milling",
+          "stage": "finish",
+          "features": [
+            "Наружный контур"
+          ],
+          "description": "Чистовой проход на всю высоту с коррекцией G41",
+          "tool": {
+            "kind": "end_mill",
+            "diameter_mm": 16.0,
+            "diameter_is": "maximum",
+            "min_cutting_length_mm": 16.0,
+            "thread_pitch_mm": null,
+            "requirements": ""
+          },
+          "stop_after": null,
+          "basis": {
+            "kind": "decision",
+            "text": "Чистовой проход на всю высоту с коррекцией G41"
+          }
+        }
+      ]
+    }
+  ],
+  "alternatives": [
+    "Болты M10 через готовые отверстия Ø11: выбрано. Контур открыт, остановок нет, обрезков не остаётся.",
+    "Болты в углах отхода: отказ. Срезаемые углы малы, две головки туда не помещаются.",
+    "Контур в тисках: отказ. Губки закрывают две стороны из восьми."
+  ],
+  "manual_work": [
+    "Притупить острые кромки контура и отверстий с нижней стороны"
+  ],
+  "questions": []
+}

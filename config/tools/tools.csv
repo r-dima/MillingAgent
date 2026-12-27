@@ -1,0 +1,96 @@
+id,type,name,manufacturer,order_code,diameter,teeth,pitch,point_angle,cutting_length,hole,source,page,added_by,note
+face63,face_mill,FACEMILL D63 Z5,WIDIA,VSM890D063Z05S22SN12 (6596070),63,5,,,9.8,,ZORO-6596070,карточка товара,catalog,"Корпус со сменными пластинами, пластины под материал в rates.csv"
+em4,end_mill,ENDMILL D4 Z4,WIDIA,477704002T,4,4,,,12,,GTD,L4-L5,catalog,VariMill I 4777
+em5,end_mill,ENDMILL D5 Z4,WIDIA,477705002T,5,4,,,13,,GTD,L4-L5,catalog,VariMill I 4777
+em6,end_mill,ENDMILL D6 Z4,WIDIA,477706002T,6,4,,,13,,GTD,L4-L5,catalog,VariMill I 4777
+em8,end_mill,ENDMILL D8 Z4,WIDIA,477708003T,8,4,,,16,,GTD,L4-L5,catalog,VariMill I 4777
+em10,end_mill,ENDMILL D10 Z4,WIDIA,477710004T,10,4,,,22,,GTD,L4-L5,catalog,VariMill I 4777
+em10s,end_mill,ENDMILL D10 Z4 SHARP,WIDIA,4777100Z4T,10,4,,,22,,GTD,L4-L5,catalog,"VariMill I 4777, острые углы, для плоского дна"
+em12,end_mill,ENDMILL D12 Z4,WIDIA,477712005T,12,4,,,26,,GTD,L4-L5,catalog,VariMill I 4777
+em14,end_mill,ENDMILL D14 Z4,WIDIA,477714015T,14,4,,,26,,GTD,L4-L5,catalog,VariMill I 4777
+em16,end_mill,ENDMILL D16 Z4,WIDIA,477716006T,16,4,,,32,,GTD,L4-L5,catalog,VariMill I 4777
+em18,end_mill,ENDMILL D18 Z4,WIDIA,477718018T,18,4,,,32,,GTD,L4-L5,catalog,VariMill I 4777
+em20,end_mill,ENDMILL D20 Z4,WIDIA,477720007T,20,4,,,38,,GTD,L4-L5,catalog,VariMill I 4777
+em25,end_mill,ENDMILL D25 Z4,WIDIA,477725008T,25,4,,,45,,GTD,L4-L5,catalog,VariMill I 4777
+alu3,end_mill,ENDMILL ALU D3 Z3,WIDIA,510303000,3,3,,,12,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu4,end_mill,ENDMILL ALU D4 Z3,WIDIA,510304001,4,3,,,12,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu5,end_mill,ENDMILL ALU D5 Z3,WIDIA,510305001,5,3,,,14,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu6,end_mill,ENDMILL ALU D6 Z3,WIDIA,510306002,6,3,,,16,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu8,end_mill,ENDMILL ALU D8 Z3,WIDIA,510308003,8,3,,,20,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu10,end_mill,ENDMILL ALU D10 Z3,WIDIA,510310004,10,3,,,22,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu12,end_mill,ENDMILL ALU D12 Z3,WIDIA,510312005,12,3,,,25,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu14,end_mill,ENDMILL ALU D14 Z3,WIDIA,510314014,14,3,,,32,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu16,end_mill,ENDMILL ALU D16 Z3,WIDIA,510316006,16,3,,,32,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu18,end_mill,ENDMILL ALU D18 Z3,WIDIA,510318018,18,3,,,38,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+alu20,end_mill,ENDMILL ALU D20 Z3,WIDIA,510320007,20,3,,,38,,GTD,L125,catalog,"AluSurf 5103, для алюминия"
+chamfer6,chamfer_mill,CHAMFER MILL D6 90DEG,WIDIA,423036-000060,6,4,,90,1,,GTD,"M3, M8",catalog,"NINA 423036, торцом не режет"
+chamfer8,chamfer_mill,CHAMFER MILL D8 90DEG,WIDIA,423036-000080,8,4,,90,1.5,,GTD,"M3, M8",catalog,"NINA 423036, торцом не режет"
+chamfer10,chamfer_mill,CHAMFER MILL D10 90DEG,WIDIA,423036-000100,10,4,,90,2,,GTD,"M3, M8",catalog,"NINA 423036, торцом не режет"
+drill2_5,drill,DRILL D2.5,WIDIA,VDS202A02500,2.5,2,,140,17,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill3,drill,DRILL D3,WIDIA,VDS202A03000,3,2,,140,23,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill3_3,drill,DRILL D3.3,WIDIA,VDS202A03300,3.3,2,,140,23,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill4,drill,DRILL D4,WIDIA,VDS202A04000,4,2,,140,29,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill4_2,drill,DRILL D4.2,WIDIA,VDS202A04200,4.2,2,,140,29,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill5,drill,DRILL D5,WIDIA,VDS202A05000,5,2,,140,35,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill5_5,drill,DRILL D5.5,WIDIA,VDS202A05500,5.5,2,,140,35,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill5_8,drill,DRILL D5.8,WIDIA,VDS202A05800,5.8,2,,140,35,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill6,drill,DRILL D6,WIDIA,VDS202A06000,6,2,,140,35,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill6_6,drill,DRILL D6.6,WIDIA,VDS202A06600,6.6,2,,140,43,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill6_8,drill,DRILL D6.8,WIDIA,VDS202A06800,6.8,2,,140,43,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill7,drill,DRILL D7,WIDIA,VDS202A07000,7,2,,140,43,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill7_8,drill,DRILL D7.8,WIDIA,VDS202A07800,7.8,2,,140,43,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill8,drill,DRILL D8,WIDIA,VDS202A08000,8,2,,140,43,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill8_5,drill,DRILL D8.5,WIDIA,VDS202A08500,8.5,2,,140,49,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill9,drill,DRILL D9,WIDIA,VDS202A09000,9,2,,140,49,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill9_8,drill,DRILL D9.8,WIDIA,VDS202A09800,9.8,2,,140,49,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill10,drill,DRILL D10,WIDIA,VDS202A10000,10,2,,140,49,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill10_2,drill,DRILL D10.2,WIDIA,VDS202A10200,10.2,2,,140,56,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill11,drill,DRILL D11,WIDIA,VDS202A11000,11,2,,140,56,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill11_8,drill,DRILL D11.8,WIDIA,VDS202A11800,11.8,2,,140,56,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill12,drill,DRILL D12,WIDIA,VDS202A12000,12,2,,140,56,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill13,drill,DRILL D13,WIDIA,VDS202A13000,13,2,,140,60,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill13_5,drill,DRILL D13.5,WIDIA,VDS202A13500,13.5,2,,140,60,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill14,drill,DRILL D14,WIDIA,VDS202A14000,14,2,,140,60,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill15_5,drill,DRILL D15.5,WIDIA,VDS202A15500,15.5,2,,140,63,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill15_8,drill,DRILL D15.8,WIDIA,VDS202A15800,15.8,2,,140,63,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill16,drill,DRILL D16,WIDIA,VDS202A16000,16,2,,140,63,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill17_5,drill,DRILL D17.5,WIDIA,VDS202A17500,17.5,2,,140,71,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill18,drill,DRILL D18,WIDIA,VDS202A18000,18,2,,140,71,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill19_5,drill,DRILL D19.5,WIDIA,VDS202A19500,19.5,2,,140,77,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+drill20,drill,DRILL D20,WIDIA,VDS202A20000,20,2,,140,77,any,VDS-5XD,VDS202A 5xD,catalog,"Наружная СОЖ. Угол 140 оценён по высоте вершины L5, в таблице его нет"
+spot10,spot_drill,SPOT DRILL D10 90DEG,GARANT,112108 (набор),10,2,,90,,any,GARANT-3303129,паспорт,catalog,Длина режущей части в паспорте набора не найдена
+tap3,tap,TAP M3X0.5,WIDIA,VTSPO5505,3,2,0.5,,19.0,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb3,tap,TAP BLIND M3X0.5,WIDIA,VTSFT-TC5505,3,3,0.5,,14.7,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap4,tap,TAP M4X0.7,WIDIA,VTSPO5509,4,2,0.7,,19.3,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb4,tap,TAP BLIND M4X0.7,WIDIA,VTSFT-TC5509,4,3,0.7,,9.7,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap5,tap,TAP M5X0.8,WIDIA,VTSPO5511,5,2,0.8,,23.1,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb5,tap,TAP BLIND M5X0.8,WIDIA,VTSFT-TC5511,5,3,0.8,,12.7,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap6,tap,TAP M6X1,WIDIA,VTSPO5513,6,3,1,,25.4,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb6,tap,TAP BLIND M6X1,WIDIA,VTSFT-TC5513,6,3,1,,16.0,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap8,tap,TAP M8X1.25,WIDIA,VTSPO5519,8,3,1.25,,28.7,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb8,tap,TAP BLIND M8X1.25,WIDIA,VTSFT-TC5519,8,3,1.25,,17.5,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap10,tap,TAP M10X1.5,WIDIA,VTSPO5525,10,3,1.5,,32.0,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb10,tap,TAP BLIND M10X1.5,WIDIA,VTSFT-TC5525,10,3,1.5,,19.0,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap12,tap,TAP M12X1.75,WIDIA,VTSPO5531,12,3,1.75,,44.2,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb12,tap,TAP BLIND M12X1.75,WIDIA,VTSFT-TC5531,12,3,1.75,,23.9,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap14,tap,TAP M14X2,WIDIA,VTSPO5534,14,3,2,,44.2,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb14,tap,TAP BLIND M14X2,WIDIA,VTSFT-TC5535,14,3,2,,25.4,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP49EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap16,tap,TAP M16X2,WIDIA,VTSPO5536,16,3,2,,48.0,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb16,tap,TAP BLIND M16X2,WIDIA,VTSFT-TC5537,16,3,2,,27.7,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+tap20,tap,TAP M20X2.5,WIDIA,VTSPO5540,20,3,2.5,,52.8,through,TAPPING,D30,catalog,VariTap VT-SPO WP42EG. Длина L2 с шейкой. Класс точности проверить по чертежу
+tapb20,tap,TAP BLIND M20X2.5,WIDIA,VTSFT-TC5541,20,4,2.5,,34.0,blind,TAPPING,D32,catalog,"VariTap VT-SFT WP42EG. Длина L3, только резьба. Класс точности проверить по чертежу"
+ream4,reamer,REAMER D4 H7,GARANT,162900 4,4,6,,,18,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream5,reamer,REAMER D5 H7,GARANT,162900 5,5,6,,,21,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream6,reamer,REAMER D6 H7,GARANT,162900 6,6,6,,,26,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream8,reamer,REAMER D8 H7,GARANT,162900 8,8,6,,,28,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream10,reamer,REAMER D10 H7,GARANT,162900 10,10,6,,,36,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream12,reamer,REAMER D12 H7,GARANT,162900 12,12,6,,,36,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream14,reamer,REAMER D14 H7,GARANT,162900 14,14,,,,36,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream16,reamer,REAMER D16 H7,GARANT,162900 16,16,8,,,52,through,GARANT-162900,карточка 162900,catalog,
+ream18,reamer,REAMER D18 H7,GARANT,162900 18,18,,,,52,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+ream20,reamer,REAMER D20 H7,GARANT,162900 20,20,,,,52,through,GARANT-162900,карточка 162900,catalog,"Длина по ближайшему меньшему размеру серии, у этого не короче"
+spot10h,spot_drill,SPOT DRILL D10 90DEG HSS-E,GARANT,112000 10,10.0,2,,90.0,5.0,any,https://hoffmann-group.com/p/112000-10,"Карточка 112000 10, технические данные и таблица применения",agent,"HSS-E без покрытия. Длина 5 мм - расстояние от угла кромки до вершины, канавка 25 мм. Vc 30 для стали до 750 Н/мм2 (до 500 Н/мм2 указано 40), взято меньшее. Единица Vc на странице не подписана, принято м/мин. СОЖ в прочитанных данных не указана, включена как у spot10 в таблице. Паспорт советует считать обороты по фактическому диаметру центровки."
+em6l,end_mill,ENDMILL D6 Z4 LONG,WIDIA,471706002LW,6.0,4,,,32.0,,https://taindustrial.com/customer/docs/skudocs/widia-hanita-1920424-catalog.pdf,"с. 10 (применение), с. 20 (размеры), с. 22 (режимы)",agent,"VariMill I 4717, TiAlN, хвостовик 6 мм Weldon, общая длина 76 мм, фаска на углах 0,4 мм. Режимы черновые: ap до Ap1 max при ae не больше 0,2D = 1,2 мм, Vc 150-200. Чистовые: ae 0,05D, Vc 300-400. Полный паз не рекомендован, поэтому feed_slot пустой; спиральная интерполяция разрешена. СОЖ на прочитанных страницах не указана, включена как у серии 4777 в таблице."
+chamfer10p,chamfer_mill,CHAMFER MILL D10 90DEG POINTED,GARANT,208070 10,10.0,2,,90.0,5.0,,https://hoffmann-group.com/GB/en/houk/p/208070-10,"Карточка 208070 10, технические данные и таблица применения",agent,"Твёрдый сплав без покрытия. Подходящая остроконечная фреза WIDIA не найдена. Высота конуса 5 мм рассчитана по D10 и углу 90°, в паспорте её нет; полная режущая длина 22 мм. ap max 22 мм указан у продавца Zoro, здесь ограничен конусом. Острый конец прямо не назван: указаны угол при вершине и применение как NC-центровки. Vc 60 для стали до 750 Н/мм2 (до 500 Н/мм2 указано 70). Единица Vc не подписана, принято м/мин. Подача 0,05 мм/зуб для бокового фрезерования."
+ream12b,reamer,REAMER D12 H7 CARBIDE,GARANT,164340 12,12.0,6,,,44.0,any,https://hoffmann-group.com/GB/en/houk/p/164340-12,"Карточка 164340 12; подача: паспорт 164340 11, с. 2, https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_1073396.pdf",agent,"Твёрдый сплав без покрытия, H7. Основное назначение - сквозные отверстия, стружка идёт вперёд; в паспорте сказано, что заборный конус подходит и для глухих. Vc 35 для алюминия, 30 для короткостружечного, взято меньшее. Подачи для алюминия в паспорте нет. Припуск 0,1-0,2 мм на диаметр (паспорт D11). Внутренней СОЖ нет."
+bore70s,boring_head,FINE BORING HEAD D70,Sandvik Coromant,825-87TC11-C5 (6352216),70.0,1,,,70.0,any,https://www.sandvik.coromant.com/en-us/product-details?c=825-87TC11-C5,Карточка 825-87TC11-C5; режимы: таблица на https://www.sandvik.coromant.com/en-gb/tools/boring-and-reaming-tools/fine-boring-tools/corobore-826/how-to-use-corobore-826,agent,"Диапазон 69-87 мм, пластина TCMT 110304-PF 4325, соединение Coromant Capto C5, корпус 63 мм. Длина 70 мм - функциональная длина головки, не длина кромки. Режимов для самой головки в карточке нет. Подача 0,09 - меньшая из 0,09 и 0,13, ap 0,4 мм на сторону. Точность настройки в карточке не указана."

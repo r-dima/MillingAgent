@@ -1,0 +1,372 @@
+tool_id,group,vc,vc_max,feed,feed_slot,max_ap,coolant,status,analog_of,source,page,added_by,note
+face63,P1,245,296,0.1,,9.8,no,datasheet,,ALL-STAR,F7-F8,catalog,"Пластина SNPX-MM WP40PM. Пересчёт из SFM и IPT, подача Light при ae 40-100%"
+face63,P2,180,250,0.1,,9.8,no,datasheet,,ALL-STAR,F7-F8,catalog,"Пластина SNPX-MM WP40PM. Пересчёт из SFM и IPT, подача Light при ae 40-100%"
+face63,M1,155,195,0.1,,9.8,no,datasheet,,ALL-STAR,F7-F8,catalog,"Пластина SNPX-MM WP40PM. Пересчёт из SFM и IPT, подача Light при ae 40-100%"
+face63,N1,875,1074,0.0508,,9.8,no,datasheet,,ALL-STAR,F7-F8,catalog,"Пластина SNHX-ALP WN25PM. Пересчёт из SFM и IPT, подача Light при ae 40-100%"
+em4,P1,150,200,0.028,0.0224,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,P2,140,190,0.028,0.0224,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,P3,120,160,0.023,0.0184,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,P4,90,150,0.021,0.0168,3,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,M1,90,115,0.023,0.0184,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,M2,60,80,0.019,0.0152,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,K1,120,150,0.028,0.0224,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em4,K2,110,140,0.023,0.0184,4,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,P1,150,200,0.036,0.0288,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,P2,140,190,0.036,0.0288,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,P3,120,160,0.03,0.024,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,P4,90,150,0.027,0.0216,3.75,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,M1,90,115,0.03,0.024,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,M2,60,80,0.024,0.0192,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,K1,120,150,0.036,0.0288,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em5,K2,110,140,0.03,0.024,5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,P1,150,200,0.044,0.0352,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,P2,140,190,0.044,0.0352,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,P3,120,160,0.036,0.0288,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,P4,90,150,0.033,0.0264,4.5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,M1,90,115,0.036,0.0288,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,M2,60,80,0.029,0.0232,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,K1,120,150,0.044,0.0352,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em6,K2,110,140,0.036,0.0288,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,P1,150,200,0.06,0.048,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,P2,140,190,0.06,0.048,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,P3,120,160,0.05,0.04,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,P4,90,150,0.045,0.036,6,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,M1,90,115,0.05,0.04,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,M2,60,80,0.04,0.032,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,K1,120,150,0.06,0.048,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em8,K2,110,140,0.05,0.04,8,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,P1,150,200,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,P2,140,190,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,P3,120,160,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,P4,90,150,0.054,0.0432,7.5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,M1,90,115,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,M2,60,80,0.048,0.0384,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,K1,120,150,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10,K2,110,140,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,P1,150,200,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,P2,140,190,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,P3,120,160,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,P4,90,150,0.054,0.0432,7.5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,M1,90,115,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,M2,60,80,0.048,0.0384,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,K1,120,150,0.072,0.0576,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em10s,K2,110,140,0.061,0.0488,10,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,P1,150,200,0.083,0.0664,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,P2,140,190,0.083,0.0664,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,P3,120,160,0.07,0.056,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,P4,90,150,0.062,0.0496,9,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,M1,90,115,0.07,0.056,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,M2,60,80,0.056,0.0448,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,K1,120,150,0.083,0.0664,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em12,K2,110,140,0.07,0.056,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,P1,150,200,0.092,0.0736,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,P2,140,190,0.092,0.0736,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,P3,120,160,0.079,0.0632,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,P4,90,150,0.07,0.056,10.5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,M1,90,115,0.079,0.0632,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,M2,60,80,0.063,0.0504,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,K1,120,150,0.092,0.0736,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em14,K2,110,140,0.079,0.0632,14,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,P1,150,200,0.101,0.0808,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,P2,140,190,0.101,0.0808,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,P3,120,160,0.087,0.0696,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,P4,90,150,0.077,0.0616,12,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,M1,90,115,0.087,0.0696,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,M2,60,80,0.07,0.056,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,K1,120,150,0.101,0.0808,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em16,K2,110,140,0.087,0.0696,16,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,P1,150,200,0.108,0.0864,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,P2,140,190,0.108,0.0864,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,P3,120,160,0.095,0.076,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,P4,90,150,0.083,0.0664,13.5,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,M1,90,115,0.095,0.076,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,M2,60,80,0.076,0.0608,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,K1,120,150,0.108,0.0864,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em18,K2,110,140,0.095,0.076,18,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,P1,150,200,0.114,0.0912,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,P2,140,190,0.114,0.0912,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,P3,120,160,0.101,0.0808,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,P4,90,150,0.088,0.0704,15,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,M1,90,115,0.101,0.0808,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,M2,60,80,0.081,0.0648,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,K1,120,150,0.114,0.0912,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em20,K2,110,140,0.101,0.0808,20,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,P1,150,200,0.124,0.0992,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,P2,140,190,0.124,0.0992,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,P3,120,160,0.114,0.0912,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,P4,90,150,0.098,0.0784,18.75,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,M1,90,115,0.114,0.0912,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,M2,60,80,0.091,0.0728,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,K1,120,150,0.124,0.0992,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+em25,K2,110,140,0.114,0.0912,25,yes,datasheet,,ALL-STAR,F50,catalog,В пазу подача на 20% ниже
+alu3,N1,500,2000,0.027,0.0216,3,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu3,N2,500,1500,0.024,0.0192,3,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu4,N1,500,2000,0.027,0.0216,4,yes,analog,5103 D3,GTD,L127,catalog,В пазу подача на 20% ниже
+alu4,N2,500,1500,0.024,0.0192,4,yes,analog,5103 D3,GTD,L127,catalog,В пазу подача на 20% ниже
+alu5,N1,500,2000,0.027,0.0216,5,yes,analog,5103 D3,GTD,L127,catalog,В пазу подача на 20% ниже
+alu5,N2,500,1500,0.024,0.0192,5,yes,analog,5103 D3,GTD,L127,catalog,В пазу подача на 20% ниже
+alu6,N1,500,2000,0.054,0.0432,6,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu6,N2,500,1500,0.049,0.0392,6,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu8,N1,500,2000,0.072,0.0576,8,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu8,N2,500,1500,0.065,0.052,8,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu10,N1,500,2000,0.09,0.072,10,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu10,N2,500,1500,0.081,0.0648,10,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu12,N1,500,2000,0.108,0.0864,12,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu12,N2,500,1500,0.097,0.0776,12,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu14,N1,500,2000,0.108,0.0864,14,yes,analog,5103 D12,GTD,L127,catalog,В пазу подача на 20% ниже
+alu14,N2,500,1500,0.097,0.0776,14,yes,analog,5103 D12,GTD,L127,catalog,В пазу подача на 20% ниже
+alu16,N1,500,2000,0.144,0.1152,16,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu16,N2,500,1500,0.13,0.104,16,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu18,N1,500,2000,0.144,0.1152,18,yes,analog,5103 D16,GTD,L127,catalog,В пазу подача на 20% ниже
+alu18,N2,500,1500,0.13,0.104,18,yes,analog,5103 D16,GTD,L127,catalog,В пазу подача на 20% ниже
+alu20,N1,500,2000,0.18,0.144,20,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+alu20,N2,500,1500,0.162,0.1296,20,yes,datasheet,,GTD,L127,catalog,В пазу подача на 20% ниже
+chamfer6,P1,150,200,0.035,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer6,P2,140,190,0.035,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer6,M1,90,115,0.029,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer6,K1,120,150,0.035,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer6,N1,500,2000,0.048,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer6,N2,500,1500,0.043,,1,yes,datasheet,,GTD,M11,catalog,
+chamfer8,P1,150,200,0.048,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer8,P2,140,190,0.048,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer8,M1,90,115,0.04,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer8,K1,120,150,0.048,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer8,N1,500,2000,0.064,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer8,N2,500,1500,0.058,,1.5,yes,datasheet,,GTD,M11,catalog,
+chamfer10,P1,150,200,0.058,,2,yes,datasheet,,GTD,M11,catalog,
+chamfer10,P2,140,190,0.058,,2,yes,datasheet,,GTD,M11,catalog,
+chamfer10,M1,90,115,0.048,,2,yes,datasheet,,GTD,M11,catalog,
+chamfer10,K1,120,150,0.058,,2,yes,datasheet,,GTD,M11,catalog,
+chamfer10,N1,500,2000,0.08,,2,yes,datasheet,,GTD,M11,catalog,
+chamfer10,N2,500,1500,0.072,,2,yes,datasheet,,GTD,M11,catalog,
+drill2_5,P1,60,100,0.05,,,yes,analog,VDS2 D2,ALL-STAR,F84,catalog,
+drill2_5,N1,90,270,0.06,,,yes,analog,VDS2 D2,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill3,P1,60,100,0.07,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill3,N1,90,270,0.08,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill3_3,P1,60,100,0.07,,,yes,analog,VDS2 D3,ALL-STAR,F84,catalog,
+drill3_3,N1,90,270,0.08,,,yes,analog,VDS2 D3,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill4,P1,60,100,0.08,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill4,N1,90,270,0.1,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill4_2,P1,60,100,0.08,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,
+drill4_2,N1,90,270,0.1,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill5,P1,60,100,0.08,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,
+drill5,N1,90,270,0.1,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill5_5,P1,60,100,0.08,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,
+drill5_5,N1,90,270,0.1,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill5_8,P1,60,100,0.08,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,
+drill5_8,N1,90,270,0.1,,,yes,analog,VDS2 D4,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill6,P1,60,100,0.11,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill6,N1,90,270,0.12,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill6_6,P1,60,100,0.11,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,
+drill6_6,N1,90,270,0.12,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill6_8,P1,60,100,0.11,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,
+drill6_8,N1,90,270,0.12,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill7,P1,60,100,0.11,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,
+drill7,N1,90,270,0.12,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill7_8,P1,60,100,0.11,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,
+drill7_8,N1,90,270,0.12,,,yes,analog,VDS2 D6,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill8,P1,60,100,0.13,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill8,N1,90,270,0.16,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill8_5,P1,60,100,0.13,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,
+drill8_5,N1,90,270,0.16,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill9,P1,60,100,0.13,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,
+drill9,N1,90,270,0.16,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill9_8,P1,60,100,0.13,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,
+drill9_8,N1,90,270,0.16,,,yes,analog,VDS2 D8,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill10,P1,60,100,0.15,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill10,N1,90,270,0.2,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill10_2,P1,60,100,0.15,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,
+drill10_2,N1,90,270,0.2,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill11,P1,60,100,0.15,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,
+drill11,N1,90,270,0.2,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill11_8,P1,60,100,0.15,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,
+drill11_8,N1,90,270,0.2,,,yes,analog,VDS2 D10,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill12,P1,60,100,0.18,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill12,N1,90,270,0.24,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill13,P1,60,100,0.18,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,
+drill13,N1,90,270,0.24,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill13_5,P1,60,100,0.18,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,
+drill13_5,N1,90,270,0.24,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill14,P1,60,100,0.18,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,
+drill14,N1,90,270,0.24,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill15_5,P1,60,100,0.18,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,
+drill15_5,N1,90,270,0.24,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill15_8,P1,60,100,0.18,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,
+drill15_8,N1,90,270,0.24,,,yes,analog,VDS2 D12,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill16,P1,60,100,0.22,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill16,N1,90,270,0.28,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill17_5,P1,60,100,0.22,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,
+drill17_5,N1,90,270,0.28,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill18,P1,60,100,0.22,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,
+drill18,N1,90,270,0.28,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill19_5,P1,60,100,0.22,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,
+drill19_5,N1,90,270,0.28,,,yes,analog,VDS2 D16,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+drill20,P1,60,100,0.28,,,yes,datasheet,,ALL-STAR,F84,catalog,
+drill20,N1,90,270,0.32,,,yes,datasheet,,ALL-STAR,F84,catalog,"Строки N21-N24, на странице не подписано, что это алюминий"
+spot10,P1,50,,0.04,,,yes,analog,GARANT 112000 D6,GARANT-3303129,паспорт,catalog,"Vc из паспорта набора, подача от D6"
+spot10,N1,50,,0.04,,,yes,analog,spot10 по стали P1,GARANT-3303129,паспорт,catalog,"Строка для алюминия не проверена, взята низкая скорость по стали"
+tap3,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap3,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap3,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap3,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap3,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb3,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb3,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb3,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb3,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb3,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap4,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap4,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap4,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap4,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap4,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb4,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb4,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb4,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb4,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb4,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap5,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap5,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap5,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap5,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap5,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb5,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb5,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb5,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb5,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb5,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap6,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap6,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap6,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap6,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap6,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb6,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb6,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb6,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb6,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb6,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap8,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap8,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap8,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap8,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap8,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb8,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb8,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb8,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb8,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb8,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap10,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap10,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap10,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap10,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap10,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb10,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb10,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb10,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb10,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb10,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap12,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap12,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap12,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap12,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap12,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb12,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb12,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb12,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb12,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb12,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap14,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap14,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap14,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap14,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap14,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb14,P1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb14,P2,6,9,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb14,P3,3,4,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb14,M1,3,4,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap16,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap16,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap16,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap16,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap16,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb16,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb16,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb16,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb16,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb16,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap20,P1,27,34,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap20,P2,21,27,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap20,P3,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap20,M1,12,15,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tap20,N1,46,57,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb20,P1,18,26,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb20,P2,15,22,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb20,P3,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb20,M1,9,13,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+tapb20,N1,34,48,,,,yes,datasheet,,ALL-STAR,F100,catalog,Начальная скорость каталога
+ream4,P1,15,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream4,P2,10,,0.15,,,yes,analog,"162900 D4,6",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream4,M1,5,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream4,K1,5,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream4,N1,20,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream4,N2,20,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,P1,15,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,P2,10,,0.15,,,yes,analog,"162900 D4,6",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,M1,5,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,K1,5,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,N1,20,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream5,N2,20,,0.15,,,yes,analog,"162900 D4,6, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,P1,15,,0.2,,,yes,analog,"162900 D5,5, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,P2,10,,0.2,,,yes,analog,"162900 D5,5",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,M1,5,,0.2,,,yes,analog,"162900 D5,5, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,K1,5,,0.2,,,yes,analog,"162900 D5,5, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,N1,20,,0.2,,,yes,analog,"162900 D5,5, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream6,N2,20,,0.2,,,yes,analog,"162900 D5,5, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,P1,15,,0.2,,,yes,analog,"162900 D6,35, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,P2,10,,0.2,,,yes,analog,"162900 D6,35",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,M1,5,,0.2,,,yes,analog,"162900 D6,35, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,K1,5,,0.2,,,yes,analog,"162900 D6,35, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,N1,20,,0.2,,,yes,analog,"162900 D6,35, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream8,N2,20,,0.2,,,yes,analog,"162900 D6,35, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,P1,15,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,P2,10,,0.25,,,yes,analog,"162900 D9,1",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,M1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,K1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,N1,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream10,N2,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,P1,15,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,P2,10,,0.25,,,yes,analog,"162900 D9,1",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,M1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,K1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,N1,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream12,N2,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,P1,15,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,P2,10,,0.25,,,yes,analog,"162900 D9,1",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,M1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,K1,5,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,N1,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream14,N2,20,,0.25,,,yes,analog,"162900 D9,1, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,P1,15,,0.3,,,yes,analog,подача для стали до 750 Н/мм2,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,P2,10,,0.3,,,yes,datasheet,,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,M1,5,,0.3,,,yes,analog,подача для стали до 750 Н/мм2,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,K1,5,,0.3,,,yes,analog,подача для стали до 750 Н/мм2,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,N1,20,,0.3,,,yes,analog,подача для стали до 750 Н/мм2,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream16,N2,20,,0.3,,,yes,analog,подача для стали до 750 Н/мм2,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,P1,15,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,P2,10,,0.3,,,yes,analog,162900 D16,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,M1,5,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,K1,5,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,N1,20,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream18,N2,20,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,P1,15,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,P2,10,,0.3,,,yes,analog,162900 D16,GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,M1,5,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,K1,5,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,N1,20,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+ream20,N2,20,,0.3,,,yes,analog,"162900 D16, подача для стали до 750 Н/мм2",GARANT-162900,карточка 162900,catalog,Vc из таблицы серии
+spot10h,P1,30.0,,0.06,,,yes,datasheet,,https://hoffmann-group.com/p/112000-10,"Карточка 112000 10, технические данные и таблица применения",agent,"HSS-E без покрытия. Длина 5 мм - расстояние от угла кромки до вершины, канавка 25 мм. Vc 30 для стали до 750 Н/мм2 (до 500 Н/мм2 указано 40), взято меньшее. Единица Vc на странице не подписана, принято м/мин. СОЖ в прочитанных данных не указана, включена как у spot10 в таблице. Паспорт советует считать обороты по фактическому диаметру центровки."
+spot10h,N1,45.0,,0.06,,,yes,analog,"112000 10, подача из общей строки карточки, для алюминия отдельной нет",https://hoffmann-group.com/p/112000-10,"Карточка 112000 10, технические данные и таблица применения",agent,"HSS-E без покрытия. Длина 5 мм - расстояние от угла кромки до вершины. Vc 45 для короткостружечного алюминия (в строке Alu Kunststoffe указано 70), взято меньшее. Единица Vc на странице не подписана, принято м/мин. СОЖ в прочитанных данных не указана, включена как у spot10 в таблице."
+em6l,P1,150.0,,0.044,,32.0,yes,datasheet,,https://taindustrial.com/customer/docs/skudocs/widia-hanita-1920424-catalog.pdf,"с. 10 (применение), с. 20 (размеры), с. 22 (режимы)",agent,"VariMill I 4717, TiAlN, хвостовик 6 мм Weldon, общая длина 76 мм, фаска на углах 0,4 мм. Режимы черновые: ap до Ap1 max при ae не больше 0,2D = 1,2 мм, Vc 150-200. Чистовые: ae 0,05D, Vc 300-400. Полный паз не рекомендован, поэтому feed_slot пустой; спиральная интерполяция разрешена. СОЖ на прочитанных страницах не указана, включена как у серии 4777 в таблице."
+chamfer10p,P1,60.0,,0.05,,5.0,yes,datasheet,,https://hoffmann-group.com/GB/en/houk/p/208070-10,"Карточка 208070 10, технические данные и таблица применения",agent,"Твёрдый сплав без покрытия. Подходящая остроконечная фреза WIDIA не найдена. Высота конуса 5 мм рассчитана по D10 и углу 90°, в паспорте её нет; полная режущая длина 22 мм. ap max 22 мм указан у продавца Zoro, здесь ограничен конусом. Острый конец прямо не назван: указаны угол при вершине и применение как NC-центровки. Vc 60 для стали до 750 Н/мм2 (до 500 Н/мм2 указано 70). Единица Vc не подписана, принято м/мин. Подача 0,05 мм/зуб для бокового фрезерования."
+ream12b,N1,30.0,,0.18,,,yes,analog,"GARANT 164340 11, подача для стали до 1100 Н/мм2",https://hoffmann-group.com/GB/en/houk/p/164340-12,"Карточка 164340 12; подача: паспорт 164340 11, с. 2, https://cdn.hoffmann-group.com/dsh/en-GB/dsh_en-gb_1073396.pdf",agent,"Твёрдый сплав без покрытия, H7. Основное назначение - сквозные отверстия, стружка идёт вперёд; в паспорте сказано, что заборный конус подходит и для глухих. Vc 35 для алюминия, 30 для короткостружечного, взято меньшее. Подачи для алюминия в паспорте нет. Припуск 0,1-0,2 мм на диаметр (паспорт D11). Внутренней СОЖ нет."
+bore70s,P1,180.0,,0.09,,0.4,yes,analog,"CoroBore 826 с пластиной TCMT 110304-PF 4325, сталь 46MnVS6",https://www.sandvik.coromant.com/en-us/product-details?c=825-87TC11-C5,Карточка 825-87TC11-C5; режимы: таблица на https://www.sandvik.coromant.com/en-gb/tools/boring-and-reaming-tools/fine-boring-tools/corobore-826/how-to-use-corobore-826,agent,"Диапазон 69-87 мм, пластина TCMT 110304-PF 4325, соединение Coromant Capto C5, корпус 63 мм. Длина 70 мм - функциональная длина головки, не длина кромки. Режимов для самой головки в карточке нет. Подача 0,09 - меньшая из 0,09 и 0,13, ap 0,4 мм на сторону. Точность настройки в карточке не указана."

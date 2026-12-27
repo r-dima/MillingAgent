@@ -1,0 +1,213 @@
+{
+  "size_x_mm": 200.0,
+  "size_y_mm": 120.0,
+  "thickness_mm": 14.0,
+  "items": [
+    {
+      "shape": {
+        "name": "Наружный контур",
+        "shape": "contour",
+        "side": "through",
+        "positions": {
+          "pattern": "center",
+          "distance_mm": 0.0,
+          "count": 1,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 0.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": [
+          {
+            "x": 100.0,
+            "y": 0.0,
+            "direction_deg": 90.0
+          },
+          {
+            "x": -100.0,
+            "y": 0.0,
+            "direction_deg": 90.0
+          },
+          {
+            "x": 0.0,
+            "y": 60.0,
+            "direction_deg": 0.0
+          },
+          {
+            "x": 0.0,
+            "y": -60.0,
+            "direction_deg": 0.0
+          },
+          {
+            "x": 100.0,
+            "y": 30.0,
+            "direction_deg": 135.0
+          },
+          {
+            "x": -100.0,
+            "y": -30.0,
+            "direction_deg": 135.0
+          },
+          {
+            "x": -100.0,
+            "y": 30.0,
+            "direction_deg": 45.0
+          },
+          {
+            "x": 100.0,
+            "y": -30.0,
+            "direction_deg": 45.0
+          }
+        ]
+      },
+      "written": "200 x 120, торцы 60, срезы 45°",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 6,3",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Верхняя плоскость",
+        "shape": "face",
+        "side": "top",
+        "positions": {
+          "pattern": "center",
+          "distance_mm": 0.0,
+          "count": 1,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 0.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "14, верхняя плоскость",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 3,2",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Нижняя плоскость",
+        "shape": "face",
+        "side": "bottom",
+        "positions": {
+          "pattern": "center",
+          "distance_mm": 0.0,
+          "count": 1,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 0.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "14, нижняя плоскость",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 3,2",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Отверстие Ø60",
+        "shape": "hole",
+        "side": "through",
+        "positions": {
+          "pattern": "center",
+          "distance_mm": 0.0,
+          "count": 1,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 60.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "Ø60 +0,19",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 3,2",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Отверстия Ø10",
+        "shape": "hole",
+        "side": "through",
+        "positions": {
+          "pattern": "line",
+          "distance_mm": 160.0,
+          "count": 2,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 10.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "2 отв. Ø10H7, 160",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 1,6",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Отверстия Ø11",
+        "shape": "hole",
+        "side": "through",
+        "positions": {
+          "pattern": "circle",
+          "distance_mm": 100.0,
+          "count": 4,
+          "angle_deg": 45.0
+        },
+        "diameter_mm": 11.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "4 отв. Ø11 на Ø100",
+      "thread": false,
+      "chamfer_mm": 0.0,
+      "roughness": "Ra 6,3",
+      "certain": true
+    },
+    {
+      "shape": {
+        "name": "Резьба M6",
+        "shape": "hole",
+        "side": "through",
+        "positions": {
+          "pattern": "circle",
+          "distance_mm": 76.0,
+          "count": 4,
+          "angle_deg": 0.0
+        },
+        "diameter_mm": 6.0,
+        "depth_mm": 0.0,
+        "width_mm": 0.0,
+        "end_distance_mm": 0.0,
+        "sides": []
+      },
+      "written": "4 отв. M6-7H на Ø76, фаска 0,5x45",
+      "thread": true,
+      "chamfer_mm": 0.5,
+      "roughness": "Ra 6,3",
+      "certain": true
+    }
+  ],
+  "requirements": [
+    "Неуказанные предельные отклонения H14, h14, ±IT14/2",
+    "Острые кромки притупить"
+  ]
+}

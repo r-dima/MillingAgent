@@ -1,0 +1,345 @@
+{
+  "title": {
+    "written": "Крышка",
+    "location": "основная надпись",
+    "confidence": "certain"
+  },
+  "material": {
+    "written": "Сталь 20",
+    "location": "основная надпись",
+    "confidence": "certain"
+  },
+  "mass_kg": 2.05,
+  "scale": "1:1",
+  "views": [
+    "главный вид",
+    "разрез А-А"
+  ],
+  "overall": [
+    {
+      "kind": "length",
+      "meaning": "длина",
+      "written": "200",
+      "nominal": 200.0,
+      "unit": "mm",
+      "upper": null,
+      "lower": null,
+      "quantity": 1,
+      "location": "главный вид",
+      "confidence": "certain",
+      "source": "drawing"
+    },
+    {
+      "kind": "length",
+      "meaning": "ширина",
+      "written": "120",
+      "nominal": 120.0,
+      "unit": "mm",
+      "upper": null,
+      "lower": null,
+      "quantity": 1,
+      "location": "главный вид",
+      "confidence": "certain",
+      "source": "drawing"
+    },
+    {
+      "kind": "length",
+      "meaning": "толщина",
+      "written": "14",
+      "nominal": 14.0,
+      "unit": "mm",
+      "upper": null,
+      "lower": null,
+      "quantity": 1,
+      "location": "разрез А-А",
+      "confidence": "certain",
+      "source": "drawing"
+    }
+  ],
+  "features": [
+    {
+      "kind": "outer_contour",
+      "name": "Наружный контур",
+      "quantity": 1,
+      "through": null,
+      "side": null,
+      "roughness": "Ra 6,3",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "length",
+          "meaning": "длина",
+          "written": "200",
+          "nominal": 200.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "length",
+          "meaning": "ширина",
+          "written": "120",
+          "nominal": 120.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "length",
+          "meaning": "высота торца",
+          "written": "60",
+          "nominal": 60.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 2,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "angle",
+          "meaning": "угол среза к торцу",
+          "written": "45°",
+          "nominal": 45.0,
+          "unit": "deg",
+          "upper": null,
+          "lower": null,
+          "quantity": 4,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "face",
+      "name": "Верхняя плоскость",
+      "quantity": 1,
+      "through": null,
+      "side": "сверху",
+      "roughness": "Ra 3,2",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "length",
+          "meaning": "толщина",
+          "written": "14",
+          "nominal": 14.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "разрез А-А",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "face",
+      "name": "Нижняя плоскость",
+      "quantity": 1,
+      "through": null,
+      "side": "снизу",
+      "roughness": "Ra 3,2",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "length",
+          "meaning": "толщина",
+          "written": "14",
+          "nominal": 14.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "разрез А-А",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "hole",
+      "name": "Отверстие Ø60",
+      "quantity": 1,
+      "through": true,
+      "side": null,
+      "roughness": "Ra 3,2",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "diameter",
+          "meaning": "диаметр",
+          "written": "Ø60 +0,19",
+          "nominal": 60.0,
+          "unit": "mm",
+          "upper": 0.19,
+          "lower": 0.0,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "hole",
+      "name": "Отверстия Ø10",
+      "quantity": 2,
+      "through": true,
+      "side": null,
+      "roughness": "Ra 1,6",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "diameter",
+          "meaning": "диаметр",
+          "written": "Ø10H7 (+0,015)",
+          "nominal": 10.0,
+          "unit": "mm",
+          "upper": 0.015,
+          "lower": 0.0,
+          "quantity": 2,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "length",
+          "meaning": "шаг",
+          "written": "160",
+          "nominal": 160.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "hole",
+      "name": "Отверстия Ø11",
+      "quantity": 4,
+      "through": true,
+      "side": null,
+      "roughness": "Ra 6,3",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "diameter",
+          "meaning": "диаметр",
+          "written": "Ø11",
+          "nominal": 11.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 4,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "diameter",
+          "meaning": "окружность центров",
+          "written": "Ø100",
+          "nominal": 100.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "threaded_hole",
+      "name": "Резьба M6",
+      "quantity": 4,
+      "through": true,
+      "side": null,
+      "roughness": "Ra 6,3",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "thread",
+          "meaning": "резьба",
+          "written": "M6-7H",
+          "nominal": 6.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 4,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        },
+        {
+          "kind": "diameter",
+          "meaning": "окружность центров",
+          "written": "Ø76",
+          "nominal": 76.0,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 1,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    },
+    {
+      "kind": "chamfer",
+      "name": "Фаска в резьбе M6",
+      "quantity": 4,
+      "through": null,
+      "side": "сверху",
+      "roughness": "Ra 6,3",
+      "from_model": null,
+      "dimensions": [
+        {
+          "kind": "length",
+          "meaning": "катет",
+          "written": "0,5×45°",
+          "nominal": 0.5,
+          "unit": "mm",
+          "upper": null,
+          "lower": null,
+          "quantity": 4,
+          "location": "главный вид",
+          "confidence": "certain",
+          "source": "drawing"
+        }
+      ]
+    }
+  ],
+  "general_roughness": {
+    "written": "Ra 6,3",
+    "location": "правый верхний угол",
+    "confidence": "certain"
+  },
+  "general_tolerance": {
+    "written": "H14, h14, ±IT14/2",
+    "location": "технические требования",
+    "confidence": "certain"
+  },
+  "notes": [
+    "Острые кромки притупить"
+  ],
+  "questions": []
+}

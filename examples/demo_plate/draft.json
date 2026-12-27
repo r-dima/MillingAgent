@@ -1,0 +1,488 @@
+{
+  "geometry": [
+    {
+      "name": "Наружный контур",
+      "shape": "contour",
+      "side": "through",
+      "positions": {
+        "pattern": "center",
+        "distance_mm": 0.0,
+        "count": 1,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": [
+        {
+          "x": 100.0,
+          "y": 0.0,
+          "direction_deg": 90.0
+        },
+        {
+          "x": -100.0,
+          "y": 0.0,
+          "direction_deg": 90.0
+        },
+        {
+          "x": 0.0,
+          "y": 60.0,
+          "direction_deg": 0.0
+        },
+        {
+          "x": 0.0,
+          "y": -60.0,
+          "direction_deg": 0.0
+        },
+        {
+          "x": 100.0,
+          "y": 30.0,
+          "direction_deg": 135.0
+        },
+        {
+          "x": -100.0,
+          "y": -30.0,
+          "direction_deg": 135.0
+        },
+        {
+          "x": -100.0,
+          "y": 30.0,
+          "direction_deg": 45.0
+        },
+        {
+          "x": 100.0,
+          "y": -30.0,
+          "direction_deg": 45.0
+        }
+      ]
+    },
+    {
+      "name": "Верхняя плоскость",
+      "shape": "face",
+      "side": "top",
+      "positions": {
+        "pattern": "center",
+        "distance_mm": 0.0,
+        "count": 1,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    },
+    {
+      "name": "Нижняя плоскость",
+      "shape": "face",
+      "side": "bottom",
+      "positions": {
+        "pattern": "center",
+        "distance_mm": 0.0,
+        "count": 1,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    },
+    {
+      "name": "Отверстие Ø60",
+      "shape": "hole",
+      "side": "through",
+      "positions": {
+        "pattern": "center",
+        "distance_mm": 0.0,
+        "count": 1,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 60.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    },
+    {
+      "name": "Отверстия Ø10",
+      "shape": "hole",
+      "side": "through",
+      "positions": {
+        "pattern": "line",
+        "distance_mm": 160.0,
+        "count": 2,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 10.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    },
+    {
+      "name": "Отверстия Ø11",
+      "shape": "hole",
+      "side": "through",
+      "positions": {
+        "pattern": "circle",
+        "distance_mm": 100.0,
+        "count": 4,
+        "angle_deg": 45.0
+      },
+      "diameter_mm": 11.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    },
+    {
+      "name": "Резьба M6",
+      "shape": "hole",
+      "side": "through",
+      "positions": {
+        "pattern": "circle",
+        "distance_mm": 76.0,
+        "count": 4,
+        "angle_deg": 0.0
+      },
+      "diameter_mm": 6.0,
+      "depth_mm": 0.0,
+      "width_mm": 0.0,
+      "end_distance_mm": 0.0,
+      "sides": []
+    }
+  ],
+  "frames": [
+    {
+      "setup": 1,
+      "up": "top",
+      "turned_about": "none"
+    },
+    {
+      "setup": 2,
+      "up": "bottom",
+      "turned_about": "x"
+    },
+    {
+      "setup": 3,
+      "up": "bottom",
+      "turned_about": "x"
+    }
+  ],
+  "fixtures": [
+    {
+      "setup": 3,
+      "plate_x_mm": 360.0,
+      "plate_y_mm": 260.0,
+      "plate_z_mm": 50.0,
+      "face_off_mm": 0.5,
+      "clamps_from_x_mm": 0.0,
+      "standing": []
+    }
+  ],
+  "operations": [
+    {
+      "step": "1.1",
+      "features": [
+        "Верхняя плоскость"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.3,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.2",
+      "features": [
+        "Верхняя плоскость"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.3",
+      "features": [
+        "Отверстия Ø10",
+        "Отверстия Ø11",
+        "Резьба M6"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 2.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.4",
+      "features": [
+        "Отверстия Ø10"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 2.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.5",
+      "features": [
+        "Отверстия Ø11"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 2.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.6",
+      "features": [
+        "Резьба M6"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 3.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.7",
+      "features": [
+        "Отверстие Ø60"
+      ],
+      "diameter_mm": 59.5,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 1.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 8.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "Припуск 0,25 на сторону"
+    },
+    {
+      "step": "1.8",
+      "features": [
+        "Отверстие Ø60"
+      ],
+      "diameter_mm": 60.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 1.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.9",
+      "features": [
+        "Отверстия Ø10"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 3.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.10",
+      "features": [
+        "Резьба M6"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.5,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "1.11",
+      "features": [
+        "Резьба M6"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 4.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "Выход заборной части метчика"
+    },
+    {
+      "step": "2.1",
+      "features": [
+        "Нижняя плоскость"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.3,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "2.2",
+      "features": [
+        "Нижняя плоскость"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3P.1",
+      "features": [],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3P.2",
+      "features": [
+        "Наружный контур"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3P.3",
+      "features": [
+        "Болты через Ø11"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3P.4",
+      "features": [
+        "Болты через Ø11"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3P.5",
+      "features": [
+        "Болты через Ø11"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 0.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 2.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3.1",
+      "features": [
+        "Наружный контур"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 1.0,
+      "leave_mm": 0.3,
+      "step_down_mm": 8.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    },
+    {
+      "step": "3.2",
+      "features": [
+        "Наружный контур"
+      ],
+      "diameter_mm": 0.0,
+      "depth_mm": 0.0,
+      "breakthrough_mm": 1.0,
+      "leave_mm": 0.0,
+      "step_down_mm": 15.0,
+      "chamfer_mm": 0.0,
+      "inset_mm": 0.0,
+      "slot_width_mm": 0.0,
+      "reason": "По плану"
+    }
+  ],
+  "questions": []
+}

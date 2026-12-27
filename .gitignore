@@ -8,7 +8,7 @@ dist/
 .env
 out/
 
-# Чертежи, каталоги и результаты по ним
+# Drawings, catalogs and their results
 data/drawings/*
 !data/drawings/README.md
 data/catalogs/*
@@ -16,10 +16,10 @@ data/catalogs/*
 evals/*
 !evals/README.md
 
-# Результаты живых агентов на учебной детали
+# Live agent results for the demo part
 examples/demo_plate/demo_plate_*
 
-# Свой станок и свой постпроцессор
+# Your own machine and postprocessor
 postprocessors/
 config/machines/local.toml
 *haas*

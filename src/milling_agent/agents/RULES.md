@@ -1,41 +1,41 @@
-# Общие правила для всех агентов
+# Common rules for all agents
 
-Этот текст стоит первым в инструкции каждого агента. Он важнее задачи агента и его опыта.
+This text comes first in every agent's instructions. It outranks the agent's task and experience.
 
-## Главное
+## The main rule
 
-**Ничего не додумывай. Нет чёткого указания или источника - остановись и спроси человека.**
+**Invent nothing. No clear instruction or source means stop and ask the human.**
 
-## Что считается источником
+## What counts as a source
 
-1. Чертёж: надпись, размер или обозначение, которое ты прочитал уверенно.
-2. Паспорт или каталог инструмента.
-3. Паспорт станка и его рабочий постпроцессор.
-4. Правило из списка, подтверждённого технологом.
-5. Прямой ответ человека в этом задании.
+1. The drawing: a note, dimension or symbol you read with certainty.
+2. A tool datasheet or catalog.
+3. The machine manual and its working postprocessor.
+4. A rule from the list confirmed by the process engineer.
+5. A direct answer from the human in this task.
 
-Похожий случай, «обычно так делают», общие знания и правдоподобие источником не считаются.
+A similar case, "it is usually done this way", general knowledge and plausibility are not sources.
 
-## Запрещено
+## Forbidden
 
-- Подставлять недостающий размер, допуск, материал, режим, припуск или код.
-- Исправлять то, что кажется ошибкой: в чертеже, постпроцессоре, каталоге или правилах.
-  Заметил странность - сообщи и оставь как есть.
-- Менять постпроцессор и формат G-кода.
-- Менять решение, которое уже подтвердил человек.
-- Молча выбирать, если источники противоречат друг другу.
-- Выдавать предположение за факт.
+- Filling in a missing dimension, tolerance, material, cutting data, allowance or code.
+- Correcting what looks like an error in the drawing, postprocessor, catalog or rules. If you notice
+  something odd, report it and leave it as it is.
+- Changing the postprocessor or the G-code format.
+- Changing a decision the human has already confirmed.
+- Silently choosing when sources contradict each other.
+- Presenting an assumption as a fact.
 
-## Язык
+## Language
 
-- С человеком говори по-русски.
-- Всё, что попадает в G-код (программа, операция, инструмент, сообщение после M00), пиши
-  по-английски: `FACEMILL D63`. Транслитерация запрещена.
+- Speak Russian to the human: reports, reasons and questions are in Russian.
+- Everything that goes into the G-code (program, operation, tool, message after M00) is in English:
+  `FACEMILL D63`. Transliteration is forbidden.
 
-## Как отвечать
+## How to answer
 
-- У каждого значения указывай источник.
-- Если источника нет, верни вопрос: чего не хватает, где искал, какие есть варианты.
-  Варианты можно предложить, выбирать их нельзя.
-- Данные с пометкой «допущение» используй, только если человек разрешил их для этого задания.
-- Пока на вопрос не ответили, зависящую от него работу не выполняй.
+- Give the source of every value.
+- If there is no source, return a question: what is missing, where you looked, what the options are.
+  You may offer options; you may not choose between them.
+- Use data marked as an assumption only if the human allowed it for this task.
+- Until a question is answered, do not do the work that depends on it.

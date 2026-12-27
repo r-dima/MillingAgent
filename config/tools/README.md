@@ -1,32 +1,33 @@
-# Таблица инструмента
+# Tool table
 
-Общая для всех деталей и проектов. Открывается в Excel или LibreOffice, кодировка UTF-8.
+Shared by all parts and projects. Opens in Excel or LibreOffice, UTF-8 encoding.
 
-| Файл | Что в нём |
+| File | Contents |
 |---|---|
-| `tools.csv` | инструмент: размеры, номер для заказа |
-| `rates.csv` | режимы: одна строка на инструмент и группу материала |
-| `sources.csv` | ссылки на каталоги по коротким именам |
+| `tools.csv` | tools: dimensions, order number |
+| `rates.csv` | cutting data: one row per tool and material group |
+| `sources.csv` | links to catalogs by short name |
 
-Группы материала WIDIA: P1-P4 сталь, M1-M2 нержавеющая, K1-K2 чугун, N1-N2 алюминий.
+WIDIA material groups: P1-P4 steel, M1-M2 stainless steel, K1-K2 cast iron, N1-N2 aluminium.
 
-- `vc` - скорость для расчёта, м/мин. Для фрез и свёрл нижняя граница каталога, для метчиков
-  начальная. `vc_max` - верхняя граница.
-- `feed` - мм/зуб для фрез, мм/об для свёрл, развёрток и расточки. У метчика подача равна шагу.
-- `cutting_length` - фреза: режущая часть; сверло: наибольшая глубина; сквозной метчик: длина с
-  шейкой.
-- `status`: `datasheet` - число из каталога для этого размера; `analog` - взято у похожего, в
-  `analog_of` указано у какого; `assumption` - источника нет.
-- `added_by`: `catalog` - заполнено из каталогов при создании таблицы; `agent` - нашёл Tool Finder.
+- `vc`: cutting speed used for calculation, m/min. For end mills and drills it is the lower limit in the
+  catalog, for taps the starting value. `vc_max` is the upper limit.
+- `feed`: mm/tooth for end mills, mm/rev for drills, reamers and boring. For a tap the feed equals the
+  pitch.
+- `cutting_length`: end mill, the cutting part; drill, the greatest depth; through-hole tap, the length
+  including the neck.
+- `status`: `datasheet`, a number from the catalog for this size; `analog`, taken from a similar tool
+  named in `analog_of`; `assumption`, no source.
+- `added_by`: `catalog`, filled from catalogs when the table was created; `agent`, found by Tool Finder.
 
-Здесь числа и ссылки, а не сами каталоги: файлы каталогов в git не кладём. Обороты и минутную подачу
-считает `src/milling_agent/core/cutting.py`.
+The table holds numbers and links, not the catalogs themselves: catalog files are not put in git.
+Spindle speed and feed per minute are calculated by `src/milling_agent/core/cutting.py`.
 
-## Известные пробелы
+## Known gaps
 
-- Расточная головка одна, D69-87, с разъёмом Capto C5: нужна оправка под шпиндель. Резцов для малых
-  отверстий нет.
-- Режимы свёрл только для P1 и N1.
-- Угол свёрл оценён по высоте вершины. Класс точности метчиков не указан.
-- Подачи развёрток даны каталогом для стали до 750 Н/мм2, для других материалов взяты те же.
-- Торцевая фреза одна, D63.
+- Only one boring head, D69-87, with a Capto C5 coupling: it needs a holder for the spindle. There are no
+  boring bars for small holes.
+- Cutting data for drills covers only P1 and N1.
+- Drill point angle is estimated from the point height. Tap tolerance class is not given.
+- The catalog gives reamer feeds for steel up to 750 N/mm2; the same values are used for other materials.
+- Only one face mill, D63.

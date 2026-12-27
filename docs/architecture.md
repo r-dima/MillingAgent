@@ -1,83 +1,87 @@
-# Архитектура
+# Architecture
 
-Правило: **агенты принимают решения, код считает.** LLM не пишет координаты, режимы и G-код.
+Rule one: **agents decide, code calculates.** The LLM never writes coordinates, cutting data or
+G-code.
 
-Второе правило: **агенты ничего не додумывают.** Нет источника - вопрос человеку. Общий текст
-`src/milling_agent/agents/RULES.md` стоит первым в инструкции каждого агента.
+Rule two: **agents invent nothing.** No source means a question for the human. The common text in
+`src/milling_agent/agents/RULES.md` comes first in every agent's instructions.
 
-Агента запускает `agents/claude.py`: Claude Code без диалога, по подписке, ключ API не нужен.
-Агент видит только папку со своими входными файлами и умеет только читать. Ответ приходит по
-схеме, файлы пишет код.
+Agents are launched by `agents/claude.py`: Claude Code without a dialogue, on a subscription, no API
+key. An agent sees only the folder with its input files and can only read. The answer follows a
+schema, and code writes the files.
 
 ```
-чертёж ─> Drawing Analyst ─> Process Planner ─> Tool Finder ─> Toolpath Planner
-                                                                     │
-                                              траектории и режимы (код) ─> постпроцессор (код)
-                                                                     │
-                               симуляция (код) ─> Independent QA ─> готово или возврат
+drawing ─> Drawing Analyst ─> Process Planner ─> Tool Finder ─> Toolpath Planner
+                                                                      │
+                                       toolpaths and cutting data (code) ─> postprocessor (code)
+                                                                      │
+                                 simulation (code) ─> Independent QA ─> done or returned
 ```
 
-| Агент | Решает | Статус |
+| Agent | Decides | Status |
 |---|---|---|
-| CAM Orchestrator | кому передать работу, когда спросить человека | готов |
-| Drawing Analyst | что на чертеже: размеры, элементы, допуски, материал | готов, на плите 19 размеров из 19 |
-| Process Planner | заготовка, установки, крепление, порядок операций, какой нужен инструмент | готов |
-| Tool Finder | конкретный инструмент, его размеры, режимы и страница каталога | готов |
-| Toolpath Planner | геометрия по чертежу, стратегия, глубины, припуски, проходы | готов |
-| Machine Docs Finder | какая документация относится к станку | на будущее |
-| Postprocessor Engineer | постпроцессор по найденной документации | на будущее |
-| Independent QA Agent | принять или вернуть, и кому | готов |
+| CAM Orchestrator | who gets the work, when to ask a human | ready |
+| Drawing Analyst | what is on the drawing: dimensions, features, tolerances, material | ready, 19 of 19 dimensions on the test plate |
+| Process Planner | stock, setups, workholding, order of operations, what tools are needed | ready |
+| Tool Finder | the specific tool, its dimensions, cutting data and catalog page | ready |
+| Toolpath Planner | geometry from the drawing, strategy, depths, allowances, passes | ready |
+| Machine Docs Finder | which documentation belongs to the machine | planned |
+| Postprocessor Engineer | a postprocessor based on the documentation found | planned |
+| Independent QA | accept or return, and to whom | ready |
 
-## Границы
+## Boundaries
 
-- Process Planner говорит, какой инструмент нужен. Tool Finder сначала ищет в таблице
-  `config/tools`, общей для всех проектов, интернет в это время закрыт. Каталоги открываются ему
-  только для того, чего в таблице нет; найденное дописывается в неё. Каталоги в git не хранятся.
-- Есть рекомендованные Vc и fz - Tool Finder берёт их. Нет - берёт у похожего инструмента с
-  пометкой `analog` и указывает, у какого. Не нашёл и похожего - спрашивает человека.
-- Обороты и подачу всегда считает скрипт (`core/cutting.py`), не модель.
-- 3D-модель (STEP) необязательна. Её читает код (`core/model3d.py`), агент получает готовые числа.
-  Размеры всегда с чертежа, из модели только то, чего на нём нет.
-- Координаты считает код (`cam/shapes.py`): агент даёт размеры с чертежа, выдуманное число не пройдёт.
-  Зеркальное расположение так не поймать, его проверит Independent QA.
-- Готовый G-код проверяет симуляция (`sim/verify.py`): все установки подряд, плита, пальцы, болты,
-  прихваты, губки, масса с чертежа. Не прошёл - G-код не записывается.
-- Крепление на плите решает Process Planner: где, сколько и какие болты, на каких операциях они стоят.
-  Места в отходе считает код (`cam/bolts.py`). Симуляция после каждой операции делит металл на куски
-  (`sim/pieces.py`): держат меньше двух болтов - план или задание возвращается.
-- План проверяет код (`core/plan_check.py`): все ли элементы обработаны, есть ли отверстие до
-  развёртки и метчика, верно ли сверло под резьбу. С ошибками план возвращается агенту.
-- Вопросы всех агентов и ответы человека лежат в одном файле рядом с чертежом, `*_answers.txt`.
-- Действующий постпроцессор закрыт. Новый утверждает человек.
-- Документ обработки собирает код из решений агентов. Ошибка в тексте решения возвращается его автору,
-  нехватка раздела - это правка `report/setup_sheet.py`.
-- Independent QA сначала читает чертёж вслепую, потом код измеряет деталь по файлам G-кода
-  (`sim/measure.py`). Не сошлось - принять нельзя, даже если агент согласен.
-- Independent QA получает только чертёж, ответы человека и готовый результат, без рассуждений остальных. У него
-  право вето.
-- CAM Orchestrator (`agents/cam_orchestrator.py`) - код, а не модель: кому вернуть работу, решает
-  Independent QA, порядок и повторы считаются по изменившимся файлам. Причины возврата получает только
-  исполнитель, контролёр прошлого решения не видит.
-- Траектории не строятся по плану - причины возвращаются Process Planner.
-- Число возвратов ограничено тремя за запуск, дальше решает человек.
+- Process Planner says what tool is needed. Tool Finder looks first in the `config/tools` table,
+  shared by all projects, with no internet access. Catalogs are opened to it only for what the table
+  lacks, and what it finds is added to the table. Catalogs are not stored in git.
+- If recommended Vc and fz exist, Tool Finder uses them. If not, it takes them from a similar tool,
+  marks them `analog` and names that tool. If there is no similar tool either, it asks a human.
+- Spindle speed and feed are always calculated by code (`core/cutting.py`), not by the model.
+- A 3D model (STEP) is optional. Code reads it (`core/model3d.py`) and the agent gets the numbers.
+  Dimensions always come from the drawing; the model only supplies what the drawing lacks.
+- Coordinates are computed by code (`cam/shapes.py`): the agent gives drawing dimensions, and an
+  invented number is rejected. This does not catch mirrored positions; Independent QA checks those.
+- Finished G-code is checked in simulation (`sim/verify.py`): all setups in sequence, the plate, pins,
+  bolts, clamps, vise jaws, and the mass from the drawing. If it fails, no G-code is written.
+- Process Planner decides how the part is held on the plate: where, how many and which bolts, and
+  during which operations. Code computes the positions in offcuts (`cam/bolts.py`). After every
+  operation the simulation splits the metal into pieces (`sim/pieces.py`): if a piece is held by fewer
+  than two bolts (or one bolt and two pins), the plan or the task is returned.
+- Code checks the plan (`core/plan_check.py`): whether every feature is machined, whether a hole is
+  drilled before reaming and tapping, whether the tap drill is right. A plan with errors goes back to
+  the agent.
+- Questions from all agents and the human's answers are in one file next to the drawing,
+  `*_answers.txt`.
+- A working postprocessor is closed to changes. A new one is approved by a human.
+- Code assembles the setup sheet from the agents' decisions. An error in the text of a decision goes
+  back to its author; a missing section means a change in `report/setup_sheet.py`.
+- Independent QA first reads the drawing blind, then code measures the part from the G-code files
+  (`sim/measure.py`). If they differ, the part cannot be accepted, even if the agent agrees.
+- Independent QA receives only the drawing, the human's answers, the shop rules and the finished
+  result, without the other agents' reasoning. It has the right of veto.
+- CAM Orchestrator (`agents/cam_orchestrator.py`) is code, not a model: Independent QA decides who gets
+  the work back, and the order and repeats follow from the files that changed. Only the agent doing the
+  work receives the reasons for a return; the inspector does not see its previous verdict.
+- If toolpaths cannot be built from the plan, the reasons go back to Process Planner.
+- Returns are limited to three per run. After that a human decides.
 
-## Новый станок, на будущее
+## A new machine, planned
 
-Выполняется, только если для станка нет постпроцессора.
+Done only if the machine has no postprocessor.
 
-1. Человек даёт название станка.
-2. Machine Docs Finder ищет документацию: сначала по точной модели, затем по описанию и названию.
-   Если источники противоречат друг другу, верным считается найденное по модели.
-3. Postprocessor Engineer получает эту документацию и пишет постпроцессор.
-4. Человек утверждает результат.
+1. A human gives the machine name.
+2. Machine Docs Finder looks for documentation: first by exact model, then by description and name. If
+   sources contradict each other, the one found by model is taken as correct.
+3. Postprocessor Engineer receives the documentation and writes a postprocessor.
+4. A human approves the result.
 
-## Общие форматы
+## Common formats
 
-- `core/drawing.py`, `DrawingReport` - что прочитано с чертежа, с вопросами.
-- `core/plan.py`, `PlanDraft` - план Process Planner: установки, операции, какой нужен инструмент.
-- `core/strategy.py`, `ToolpathDraft` - задание Toolpath Planner для генератора траекторий.
-- `core/inspection.py` - независимое чтение чертежа и заключение QA.
-- `core/process.py`, `ProcessPlan` - установки и крепление. Крепление на плите без программы
-  подготовки этой плиты не принимается.
-- `core/program.py`, `SetupProgram` - программа установки без привязки к станку. Генератор
-  траекторий можно заменить на CAM, а стойку сменить, не трогая остальное.
+- `core/drawing.py`, `DrawingReport`: what was read from the drawing, with questions.
+- `core/plan.py`, `PlanDraft`: the Process Planner's plan with setups, operations and required tools.
+- `core/strategy.py`, `ToolpathDraft`: the Toolpath Planner's task for the toolpath generator.
+- `core/inspection.py`: the independent reading of the drawing and the QA verdict.
+- `core/process.py`, `ProcessPlan`: setups and workholding. Holding a part on a plate is not accepted
+  without a program that prepares the plate.
+- `core/program.py`, `SetupProgram`: a setup program not tied to a machine. The toolpath generator can
+  be replaced with a CAM system, or the control changed, without touching the rest.

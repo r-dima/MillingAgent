@@ -74,7 +74,7 @@ def test_one_command_writes_result_next_to_drawing(
 
     arguments, folder, has_key = json.loads(seen.read_text(encoding="utf-8"))
     system = arguments[arguments.index("--system-prompt") + 1]
-    assert system.index("Ничего не додумывай") < system.index("Ты Drawing Analyst")
+    assert system.index("Invent nothing") < system.index("Ты Drawing Analyst")
     assert arguments[arguments.index("--tools") + 1] == "Read"
     assert "evals" not in " ".join(arguments)  # об эталоне агент не знает
     assert folder == str(Path("out/drawing/part").resolve())

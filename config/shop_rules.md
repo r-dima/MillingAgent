@@ -1,32 +1,38 @@
-# Правила технолога
+# Shop rules
 
-Подтверждены человеком. Process Planner обязан им следовать и ссылаться на них по номеру.
-Новое правило добавляет только человек.
+Confirmed by a human process engineer. Process Planner must follow them and refer to them by number.
+Only a human adds a new rule.
 
-1. Только 3-осевой фрезерный станок.
-2. Плита из листа: припуск по толщине 1 мм на сторону.
-3. Припуск по наружному контуру 5 мм на сторону. Принято для демо плиты.
-4. Число установок и схему крепления выбирает Process Planner: сравнивает варианты и объясняет выбор.
-5. Точное большое отверстие: фрезой начерно, расточной головкой начисто. Если внутри оставлен диск на
-   болтах, головке мешает опора под ним: тогда чистовая - фрезой по кругу с `G41`.
-6. Требования к креплению на плите-приспособлении:
-   - деталь прижата плотно: не только по краям, но и в середине;
-   - обрезок, который отделяется при резе, держат свои болты, чтобы его не вырвало. Ориентир: по 2
-     болта на каждый угол и 4 на диск в середине. Это не догма, можно иначе с обоснованием;
-   - болты в отходе утоплены ниже готовой плоскости, чтобы её можно было фрезеровать;
-   - болты идут сверху в резьбу плиты, снизу ничего не крепим, старые ответы о болтах снизу не
-     действуют. Сквозь резьбовое отверстие проходит болт меньшего размера: через M16 - M12;
-   - вакуумной плиты сейчас нет.
-7. Если крепим на плите-приспособлении, нужна программа её подготовки.
-8. Смена болтов или прихватов внутри программы: остановка M00.
-9. Вылет, вибрация, мощность и сила зажима не учитываются.
-10. Названия операций и сообщения для G-кода английские, без транслитерации.
-11. Плита-приспособление есть всегда: алюминиевый прокат толщиной 50 мм, уже закреплена на столе
-    станка. Не спрашивать, есть ли она, и не описывать, как её крепить.
-    Сверху ничего не выступает, прихватов на ней нет.
-12. Износ и смену пластин решает человек у станка. Агенты об этом не пишут и не спрашивают.
-13. Размер в допуск выводит оператор: измеряет при наладке и вносит поправки в корректоры. Агенты не
-    назначают настроечных размеров. В G-коде для этого обязаны быть коррекция на длину `G43 H` у
-    каждого инструмента и на радиус `G41 D` на чистовых проходах по контуру, пазам и круглым стенкам.
-14. Отверстия в плите-приспособлении глухие. Под болт: резьба глубиной 1,5 диаметра болта, отверстие
-    под неё глубиной 2 диаметра. Для M12: сверло 10,2 на 24 мм, резьба на 18 мм.
+1. 3-axis milling machine only.
+2. Plate from sheet: 1 mm thickness allowance per side.
+3. Outer contour allowance: 5 mm per side. Accepted for the demo plate.
+4. Process Planner chooses the number of setups and the workholding: it compares options and explains
+   the choice.
+5. A large precise hole: rough with an end mill, finish with a boring head. If a disc is left inside on
+   bolts, the support under it is in the way of the head: then finish with an end mill in a circle with
+   `G41`.
+6. Requirements for holding a part on the fixture plate:
+   - the part is pressed down firmly: not only at the edges but also in the middle;
+   - an offcut that separates during cutting is held by its own bolts so that it is not torn out. A
+     guideline: 2 bolts in each corner and 4 in the disc in the middle. This is not dogma; another way
+     is fine if justified;
+   - bolts in offcuts are recessed below the finished face so that it can be milled;
+   - bolts go in from the top into threads in the plate, nothing is fastened from below, and old answers
+     about bolts from below no longer apply. A smaller bolt passes through a threaded hole: M12 through
+     M16;
+   - there is no vacuum plate at present.
+7. If the part is held on a fixture plate, a program to prepare the plate is required.
+8. Changing bolts or clamps within a program: M00 stop.
+9. Overhang, vibration, power and clamping force are not considered.
+10. Operation names and messages in the G-code are in English, without transliteration.
+11. The fixture plate is always there: rolled aluminium 50 mm thick, already fastened to the machine
+    table. Do not ask whether it exists and do not describe how to fasten it. Nothing sticks out on top
+    and there are no clamps on it.
+12. The person at the machine decides about wear and changing inserts. Agents do not write or ask about
+    it.
+13. The operator brings a dimension into tolerance: measures during setup and enters corrections in the
+    offsets. Agents do not assign setting dimensions. For this the G-code must contain length
+    compensation `G43 H` for every tool and cutter compensation `G41 D` on finishing passes along
+    contours, slots and round walls.
+14. Holes in the fixture plate are blind. For a bolt: thread depth 1.5 bolt diameters, hole depth 2
+    bolt diameters. For M12: 10.2 drill to 24 mm, thread to 18 mm.

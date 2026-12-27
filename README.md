@@ -1,14 +1,14 @@
 # MillingAgent
 
-Команда ИИ-агентов, которая по чертежу детали готовит обработку на 3-осевом фрезерном станке:
-заготовку, установки, операции с режимами и G-код.
+A team of AI agents that takes a part drawing and prepares machining on a 3-axis mill: stock, setups,
+operations with cutting data, and G-code.
 
-> **Это демо.** Вылет инструмента, вибрация, мощность и сила зажима не учитываются.
-> Запускать полученный G-код на реальном станке нельзя.
+> **This is a demo.** Tool overhang, vibration, spindle power and clamping force are ignored.
+> Do not run the generated G-code on a real machine.
 
-## Попробовать за минуту
+## Try it in a minute
 
-Без ИИ, подписки и ключей. Нужен Python 3.11 или новее.
+No AI, subscription or keys needed. Requires Python 3.11 or newer.
 
 ```bash
 python3 -m venv .venv
@@ -17,57 +17,61 @@ pip install -e .
 python -m milling_agent.demo
 ```
 
-![Чертёж учебной детали](examples/demo_plate/demo_plate.png)
+![Drawing of the demo part](examples/demo_plate/demo_plate.png)
 
-Команда строит G-код для учебной крышки, проверяет его симуляцией и измеряет деталь по G-коду.
-Файлы появятся в `out/demo/`, готовый образец лежит в [examples/demo_plate/nc](examples/demo_plate/nc).
+The command builds G-code for a demo cover plate, checks it in simulation and measures the part from
+the G-code. Files are written to `out/demo/`; a ready sample is in
+[examples/demo_plate/nc](examples/demo_plate/nc).
 
-Решения, которые обычно принимают агенты (чтение чертежа, план, выбор инструмента, задание на
-траектории), здесь записаны заранее вручную, в `examples/demo_plate/*.json`. Расчёт режимов,
-траектории, G-код, симуляция и измерение настоящие. На этой детали живые агенты ещё не запускались,
-попробовать можно так:
+The decisions the agents normally make (reading the drawing, the plan, tool selection, the toolpath
+task) were written by hand in advance and stored in `examples/demo_plate/*.json`. Cutting data,
+toolpaths, G-code, simulation and measurement are computed for real. The live agents have not been
+run on this part yet. To try them:
 
 ```bash
 python -m milling_agent.agents.cam_orchestrator examples/demo_plate/demo_plate.png
 ```
 
-## Как это работает
+## How it works
 
 ```
-чертёж -> Drawing Analyst -> Process Planner -> Tool Finder -> Toolpath Planner -> Independent QA -> G-код
-                 ^                  ^                ^                 ^                  |
-                 +------------------+----------------+-----------------+--- возврат ------+
+drawing -> Drawing Analyst -> Process Planner -> Tool Finder -> Toolpath Planner -> Independent QA -> G-code
+                  ^                  ^                ^                 ^                  |
+                  +------------------+----------------+-----------------+----- return -----+
 ```
 
-- **Агенты решают, код считает.** Модель выбирает установки, крепление, инструмент и порядок
-  операций. Режимы, координаты, траектории и G-код считает программа.
-- **Готовый G-код проверяет симуляция:** зарез, недорез, ускоренный ход через металл, болты, плита,
-  масса детали. Обрезок, который нечем удержать, - тоже ошибка.
-- **Independent QA читает чертёж заново, вслепую.** Код измеряет деталь по G-коду и сравнивает с этим
-  чтением. Не сошлось - деталь не принять, даже если агент согласен.
-- **CAM Orchestrator** возвращает работу тому, кого назвал QA, не больше трёх раз. Дальше решает
-  человек.
+- **Agents decide, code calculates.** The model chooses setups, workholding, tools and the order of
+  operations. Cutting data, coordinates, toolpaths and G-code are computed by the program.
+- **Finished G-code is checked in simulation:** gouges, leftover material, rapid moves through metal,
+  bolts, the fixture plate, part mass. An offcut that nothing holds is also an error.
+- **Independent QA reads the drawing again, blind.** Code measures the part from the G-code and
+  compares it with that reading. If they differ, the part cannot be accepted, even if the agent agrees.
+- **CAM Orchestrator** returns the work to whoever QA named, up to three times. After that a human
+  decides.
 
-## Что проверено
+## What has been verified
 
-Стальная плита с двумя пазами и десятью отверстиями: резьба M16 и M6, посадочные отверстия H7,
-цековка. Агенты прошли путь от чертежа до принятого G-кода, последний запуск - без возвратов. По
-G-коду сошлись 30 размеров из 30, масса - 7,37 кг при 7,4 кг на чертеже.
+A steel plate with two slots and ten holes: M16 and M6 threads, H7 holes, a counterbore. The agents
+went from the drawing to accepted G-code; the last run had no returns. 30 of 30 dimensions matched in
+the G-code, and the mass was 7.37 kg against 7.4 kg on the drawing.
 
-Перед этим QA дважды вернул программы: фаски делались не на своих местах.
+Before that, QA returned the programs twice: chamfers were being cut in the wrong places.
 
-| Часть | Статус |
+| Part | Status |
 |---|---|
-| Пять агентов и CAM Orchestrator | работают |
-| Таблица инструмента с источниками | готова, часть режимов принята |
-| Траектории 2.5D | готовы для деталей типа плиты с выпуклым контуром |
-| Болты в отходе и выбор схемы крепления | код и тесты готовы, агенты с ними ещё не запускались |
-| Постпроцессор | учебный, без привязки к станку |
-| Machine Docs Finder, Postprocessor Engineer | план, см. архитектуру |
+| Five agents and CAM Orchestrator | working |
+| Tool table with sources | ready, some cutting data is assumed |
+| 2.5D toolpaths | ready for plate-like parts with a convex contour |
+| Bolts in offcuts and choice of workholding | code and tests ready, not yet run with live agents |
+| Postprocessor | generic, not tied to a machine |
+| Machine Docs Finder, Postprocessor Engineer | planned, see the architecture |
 
-## Запуск
+Agent reports, setup sheets and console messages are currently in Russian. Everything inside the
+G-code is in English.
 
-Нужен Python 3.11 или новее.
+## Usage
+
+Requires Python 3.11 or newer.
 
 ```bash
 python3 -m venv .venv
@@ -76,24 +80,25 @@ pip install -e ".[dev]"
 pytest
 ```
 
-### Всё одной командой: CAM Orchestrator
+### Everything in one command: CAM Orchestrator
 
-Нужен установленный Claude Code с входом по подписке Claude. Ключ API не нужен.
+Requires Claude Code installed and signed in with a Claude subscription. No API key is needed.
 
 ```bash
 python -m milling_agent.agents.cam_orchestrator data/drawings/part.png
 ```
 
-Свой чертёж положите в `data/drawings/`: эта папка в git не попадает. Команда запускает агентов по
-очереди. Если Independent QA вернул работу, передаёт причины тому, кого он назвал, и повторяет всё,
-что от этого зависит, не больше трёх раз. Итог: `part_result.txt` рядом с чертежом.
+Put your own drawing in `data/drawings/`: that folder is not tracked by git. The command runs the
+agents in turn. If Independent QA returns the work, the reasons go to the agents it named, and
+everything that depends on them is repeated, up to three times. The result is `part_result.txt` next
+to the drawing.
 
-- Останавливается, если на чертеже что-то не прочитано, нет инструмента или решить может только
-  человек. Ответы впишите в `part_answers.txt` и запустите ту же команду.
-- Повторный запуск продолжает с места остановки и переделывает только то, чьи данные изменились.
-- `--fresh` начинает с чертежа. Ответы человека сохраняются.
+- It stops if something on the drawing is unreadable, a tool is missing, or only a human can decide.
+  Write the answers in `part_answers.txt` and run the same command.
+- A repeated run continues from where it stopped and redoes only what depends on changed data.
+- `--fresh` starts again from the drawing. Human answers are kept.
 
-Агентов можно запускать и по одному, команды ниже.
+The agents can also be run one at a time, as shown below.
 
 ### Drawing Analyst
 
@@ -101,103 +106,104 @@ python -m milling_agent.agents.cam_orchestrator data/drawings/part.png
 python -m milling_agent.agents.drawing_analyst data/drawings/part.png
 ```
 
-Читает PNG, JPG, WEBP и PDF. Итог записывается рядом с чертежом:
-`part_analysis.txt`. Неуверенно прочитанное выносится в вопросы в конце файла. Если в
-`evals/` есть эталон с тем же именем, на экран выводится сверка.
+Reads PNG, JPG, WEBP and PDF. The result is written next to the drawing: `part_analysis.txt`.
+Anything read with doubt becomes a question at the end of the file. If `evals/` holds a reference
+with the same name, a comparison is printed.
 
-3D-модель необязательна. Если рядом с чертежом лежит модель с тем же именем (`part.step` или
-`.stp`), агент берёт из неё то, чего нет на чертеже: глубину, сторону, сквозное или глухое. Главным
-остаётся чертёж, расхождения выносятся в вопросы. Один раз нужно поставить чтение STEP: `pip install -e ".[cad]"`.
+A 3D model is optional. If a model with the same name (`part.step` or `.stp`) lies next to the
+drawing, the agent takes from it what the drawing does not show: depth, side, through or blind. The
+drawing always wins, and conflicts become questions. STEP support is installed once:
+`pip install -e ".[cad]"`.
 
-Вопросы агента лежат рядом, в `part_answers.txt`. Ответы впишите туда же.
+The agent's questions are in `part_answers.txt`, next to the drawing. Write the answers there.
 
 ### Process Planner
 
-Запускается после Drawing Analyst, с тем же файлом:
+Runs after Drawing Analyst, with the same file:
 
 ```bash
 python -m milling_agent.agents.process_planner data/drawings/part.png
 ```
 
-Результат: `part_process.txt` рядом с чертежом. На открытых вопросах не останавливается,
-берёт запасной вариант и пишет об этом.
+Result: `part_process.txt` next to the drawing. Open questions do not stop it: it takes a fallback
+option and says so.
 
 ### Tool Finder
 
-Запускается после Process Planner, с тем же файлом:
+Runs after Process Planner, with the same file:
 
 ```bash
 python -m milling_agent.agents.tool_finder data/drawings/part.png
 ```
 
-Берёт инструмент из таблиц `config/tools`, интернет в это время закрыт. Чего там нет, перечисляет на
-экране, ищет в каталогах по `config/catalogs.md` и дописывает в ту же таблицу с пометкой `agent`,
-чтобы в следующий раз не искать. Обороты и подачу считает скрипт. Результат: `part_tools.txt` рядом с
-чертежом.
+Picks tools from the tables in `config/tools`, with no internet access at this step. It lists what is
+missing, looks for it in the catalogs from `config/catalogs.md`, and adds it to the same table marked
+`agent`, so it is not searched for again. Speeds and feeds are calculated by code. Result:
+`part_tools.txt` next to the drawing.
 
 ### Toolpath Planner
 
-Запускается после Tool Finder, с тем же файлом:
+Runs after Tool Finder, with the same file:
 
 ```bash
 python -m milling_agent.agents.toolpath_planner data/drawings/part.png
 ```
 
-Агент переносит размеры чертежа в геометрию и задаёт глубины, припуски и проходы. Траектории и
-G-код строит код и проверяет их симуляцией. Пока проверка не пройдена, G-код не записывается.
-Результат в папке `part_nc` рядом с чертежом: программы `.nc` и `.txt`, `SETUP_SHEET.txt`.
-С ключом `--rebuild` файлы собираются заново из готового задания, без агента.
+The agent turns drawing dimensions into geometry and sets depths, allowances and passes. Code builds
+the toolpaths and G-code and checks them in simulation. No G-code is written until the check passes.
+The result is in the `part_nc` folder next to the drawing: programs as `.nc` and `.txt`, and
+`SETUP_SHEET.txt`. `--rebuild` regenerates the files from the saved task without the agent.
 
 ### Independent QA
 
-Запускается последним, с тем же файлом:
+Runs last, with the same file:
 
 ```bash
 python -m milling_agent.agents.independent_qa data/drawings/part.png
 ```
 
-1. Агент читает чертёж вслепую, без результата и отчётов других агентов.
-2. Код измеряет деталь по файлам G-кода и сравнивает с этим чтением.
-3. Агент выносит решение: принять или вернуть, и кому.
+1. The agent reads the drawing blind, without the result or the other agents' reports.
+2. Code measures the part from the G-code files and compares it with that reading.
+3. The agent decides: accept or return, and to whom.
 
-Если измерения или симуляция не сошлись, код не даст принять деталь, даже если агент согласен.
-Результат: `part_qa.txt` рядом с чертежом.
+If the measurements or the simulation do not match, the code will not let the part be accepted, even
+if the agent agrees. Result: `part_qa.txt` next to the drawing.
 
-## Структура
+## Structure
 
 ```
-config/shop_rules.md        правила технолога
-config/catalogs.md          где искать инструмент
-config/machines/            параметры станка
-config/tools/               инструмент, режимы и ссылки на источники
-data/drawings/              чертежи (в git не попадают)
-data/catalogs/              каталоги инструмента (в git не попадают)
-examples/demo_plate/        учебный чертёж, решения и готовый G-код
-docs/                       задание, архитектура, постпроцессор
-evals/                      эталоны для проверки агентов (в git не попадают)
-src/milling_agent/agents/   агенты и их общие правила
-src/milling_agent/core/     расчёты и модели данных, без LLM
-src/milling_agent/cam/      траектории
-src/milling_agent/post/     постпроцессоры
-src/milling_agent/sim/      разбор G-кода и снятие материала
-src/milling_agent/report/   документ обработки
-tests/                      тесты и эталонный G-код
+config/shop_rules.md        the process engineer's rules
+config/catalogs.md          where to look for tools
+config/machines/            machine parameters
+config/tools/               tools, cutting data and links to sources
+data/drawings/              drawings (not tracked by git)
+data/catalogs/              tool catalogs (not tracked by git)
+examples/demo_plate/        demo drawing, decisions and finished G-code
+docs/                       specification, architecture, postprocessor
+evals/                      references for checking agents (not tracked by git)
+src/milling_agent/agents/   agents and their common rules
+src/milling_agent/core/     calculations and data models, no LLM
+src/milling_agent/cam/      toolpaths
+src/milling_agent/post/     postprocessors
+src/milling_agent/sim/      G-code parsing and material removal
+src/milling_agent/report/   setup sheet
+tests/                      tests
 ```
 
-## Проверка перед коммитом
+## Before a commit
 
 ```bash
 ruff format . && ruff check . && mypy && pytest
 ```
 
-## Документы
+## Documents
 
-- [Задание](docs/spec.md)
-- [Архитектура](docs/architecture.md)
-- [Постпроцессор](docs/postprocessor.md)
-- [Правила агентов](src/milling_agent/agents/RULES.md)
+- [Specification](docs/spec.md)
+- [Architecture](docs/architecture.md)
+- [Postprocessor](docs/postprocessor.md)
+- [Agent rules](src/milling_agent/agents/RULES.md)
 
-## Лицензия
+## License
 
-[MIT](LICENSE). Названия и артикулы инструмента принадлежат их производителям, проект с ними не
-связан.
+[MIT](LICENSE). Tool names and part numbers belong to their manufacturers; this project is not
+affiliated with them.

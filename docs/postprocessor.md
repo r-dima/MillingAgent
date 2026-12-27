@@ -1,33 +1,33 @@
-# Постпроцессор
+# Postprocessor
 
-Генератор траекторий выдаёт нейтральную программу: операции, инструмент и ходы. В G-код её
-превращает постпроцессор.
+The toolpath generator produces a neutral program: operations, tools and moves. The postprocessor
+turns it into G-code.
 
-## Что в репозитории
+## What is in the repository
 
-`src/milling_agent/post/generic.py` - учебный, без привязки к станку. Он пишет простой G-код
-общепринятыми кодами:
+`src/milling_agent/post/generic.py` is a generic postprocessor for demonstration, not tied to a
+machine. It writes simple G-code with common codes:
 
-| Коды | Для чего |
+| Codes | Purpose |
 |---|---|
-| `G21 G17 G40 G49 G80 G90` | начальное состояние |
-| `G00`, `G01`, `G02`, `G03` | ходы и дуги с `I J` |
-| `G54`-`G59` | ноль установки |
-| `G43 H` | коррекция на длину, номер H равен номеру T |
-| `G41 D`, `G40` | коррекция на радиус, в D только износ |
-| `G81`, `G83`, `G84`, `G85`, `G80` | сверление, метчик, развёртка |
-| `M06`, `M03`, `M05`, `M08`, `M09`, `M00`, `M30` | инструмент, шпиндель, СОЖ, остановка, конец |
+| `G21 G17 G40 G49 G80 G90` | initial state |
+| `G00`, `G01`, `G02`, `G03` | moves, and arcs with `I J` |
+| `G54`-`G59` | work offset of the setup |
+| `G43 H` | tool length compensation, H number equals T number |
+| `G41 D`, `G40` | cutter compensation, D holds wear only |
+| `G81`, `G83`, `G84`, `G85`, `G80` | drilling, tapping, reaming |
+| `M06`, `M03`, `M05`, `M08`, `M09`, `M00`, `M30` | tool, spindle, coolant, stop, end |
 
-**На реальном станке не запускать.** Каждой стойке нужен свой постпроцессор.
+**Do not run it on a real machine.** Every control needs its own postprocessor.
 
-## Как подключить свой
+## How to add your own
 
-1. Опишите станок в `config/machines/local.toml` по образцу `demo.toml`. Если файл есть, агенты берут
-   его. В git он не попадает.
-2. Положите модуль в `src/milling_agent/post/`, например `my_mill.py`, с функцией `create(machine)`,
-   которая возвращает объект с методом `generate(program) -> str`.
-3. Укажите имя модуля в `local.toml`: `post = "my_mill"`.
+1. Describe the machine in `config/machines/local.toml`, following `demo.toml`. If the file exists, the
+   agents use it. It is not tracked by git.
+2. Put a module in `src/milling_agent/post/`, for example `my_mill.py`, with a function
+   `create(machine)` that returns an object with the method `generate(program) -> str`.
+3. Name the module in `local.toml`: `post = "my_mill"`.
 
-Проверка `sim/gcode.py` читает готовый текст и кода постпроцессора не использует. Незнакомый ей код
-она считает ошибкой. Название каждой операции должно стоять отдельной строкой в скобках: по нему
-проверка делит программу на операции.
+The checker `sim/gcode.py` reads the finished text and does not use the postprocessor's code. It
+treats an unknown code as an error. The name of each operation must be on its own line in parentheses:
+the checker uses it to split the program into operations.

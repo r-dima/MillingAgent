@@ -1,9 +1,9 @@
-# Условный станок для демо. Свой опишите в local.toml рядом: он важнее и в git не попадает.
+# Notional machine for the demo. Describe your own in local.toml: it takes priority, git ignores it.
 name = "Demo 3-axis mill"
 travel_x_mm = 760.0
 travel_y_mm = 400.0
 travel_z_mm = 500.0
 max_rpm = 12000
 max_feed_mm_min = 10000.0
-fixture_plate_mm = 50.0  # плита-приспособление закреплена на столе всегда
+fixture_plate_mm = 50.0  # the fixture plate is always on the table
 post = "generic"

@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "milling-agent"
 version = "0.1.0"
-description = "Мультиагент: от чертежа до технологии и G-кода для 3-осевого фрезерного станка (демо)"
+description = "AI agents that turn a part drawing into verified G-code for a 3-axis mill (demo)"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

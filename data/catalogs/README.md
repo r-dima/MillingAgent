@@ -1,5 +1,4 @@
-# Каталоги инструмента
+# Tool catalogs
 
-PDF или Excel. Для расчёта нужны: диаметр, число зубьев, длина режущей части,
-Vc и fz по материалам; для свёрл - подача на оборот, для метчиков - шаг.
-В git файлы не попадают.
+PDF or Excel. The calculation needs diameter, number of teeth, cutting length, and Vc and fz by
+material; for drills, feed per revolution; for taps, pitch. Files here are not tracked by git.
